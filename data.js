@@ -194,6 +194,26 @@ window.SRC = {
   "vcmw": [
  "vicecitymapguide (secret weapons)",
  "https://vicecitymapguide.com/guides/gta-6-secret-weapons-locations/"
+],
+  "vgc": [
+ "VGC (Freddie's compound)",
+ "https://www.videogameschronicle.com/guide/gta-6-find-break-in-freddie-doomsday-compound-grand-theft-auto/"
+],
+  "htrgw": [
+ "Hold To Reset (gold G-Wagon + hurricanes)",
+ "https://holdtoreset.com/how-to-get-the-gold-g-wagon-and-unlock-hurricanes-in-gta-6/"
+],
+  "gtalab": [
+ "GTALAB (Freddie's bunker, second visit)",
+ "https://www.gtalab.gg/en/guides/freddie-bunker-retest-dubsta-hurricanes"
+],
+  "psqb": [
+ "Push Square (Retest Freddie's Defenses)",
+ "https://www.pushsquare.com/guides/gta-6-retest-freddies-defenses-walkthrough"
+],
+  "gmaporg": [
+ "gta-6-map.org (hurricane + gold G Wagon)",
+ "https://gta-6-map.org/hurricane/"
 ]
 };
 
@@ -1681,6 +1701,54 @@ window.PLACES = [
  "src": [
   "grq",
   "boom",
+  "wikeu"
+ ]
+},
+{
+ "id": "freddie",
+ "name": "Freddie's bunker (doomsday compound)",
+ "he": "הבונקר של פרדי (מתחם האפוקליפסה)",
+ "region": "North shore of Lake Leonida, North Leonard County",
+ "cats": [
+  "vehicle",
+  "money",
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  433.0,
+  341.7
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Benefactor Dubsta מוזהב, ה-G-Wagon של פרדי, בלי גשש; רישום ב-Pay 'n' Spray עולה $6,250",
+  "$6,250 במזומן מפרדי (Push Square כותב $10,000, ו-gta6wiki.eu כותב $5,000 או $6,250 — הסכום שנוי במחלוקת)",
+  "הוריקנים נפתחים לתמיד כמזג אוויר אקראי בליאונידה",
+  "שהייה בבונקר כלוצ'יה: פיג'מת ארנב (Bunny PJs), פריט שאפשר לפספס"
+ ],
+ "steps": [
+  "נוסעים לצפון מחוז לנארד, לגדה הצפונית של אגם ליאונידה. המתחם גדול, מוקף גדר חשמלית ועם שלטי אפוקליפסה. אין סמן במפה בביקור הראשון, ואפשר לעשות את זה בכל פרק, עם ג'ייסון או לוצ'יה.",
+  "ניגשים לשער הראשי ולוחצים על האינטרקום. שתי האפשרויות נגמרות באותו סירוב, אז ממשיכים ברגל סביב הגדר.",
+  "דרך כניסה אחת: ליד המכולות מחוץ לגדר חונה דחפור ליד מכולה כתומה. עולים על הדחפור, דוחפים את המכולה, ונפתח בור עם סולם. יורדים, עוברים בביוב עד סולם שני, ועולים לתוך המתחם.",
+  "דרך כניסה שנייה: מגדל המים מאחורי המתחם. מטפסים בסולם החופשי, עוברים לפלטפורמה וקופצים על גג הסככה שבפנים. מדריכים חלוקים איזו דרך עובדת בביקור הראשון ואיזו בשני — שתיהן קיימות.",
+  "בפנים יש מוקשים ורחפנים. המוקשים נראים כעיגול כהה עם גלאי ומצפצפים מהר יותר ככל שמתקרבים — מזהים ב-Focus ויורים מרחוק. את הרחפנים מורידים בירי; הם מגיעים בזוגות ואחר כך בשלישיות.",
+  "מגיעים לדלת הבונקר העגול בפינה הצפון-מערבית ומפעילים אותה. פרדי מדבר ברמקול, מבטל את המוקשים ופותח את השער, ואומר לחזור אחרי שישדרג את ההגנות.",
+  "מחכים להודעה שלו, כמה ימים במשחק. ההודעה פותחת את המשימה 'Retest Freddie's Defenses'; בלי ההודעה הביקור השני לא מתחיל.",
+  "חוזרים. הכניסה הקודמת חסומה והמוקשים והרחפנים משודרגים, אז משתמשים בדרך השנייה (או בטרקטור עם נגרר ודחפור, לפי VGC). מגיעים שוב לדלת, היא מחושמלת, פרדי פותח, ומתחיל סיור בבונקר.",
+  "באמצע הסיור מגיעה אזהרת הוריקן ופרדי שואל אם נשארים או יוצאים. יוצאים: מקבלים $6,250 ויוצאים החוצה לסערה עם הדובסטה המוזהבת מהמוסך. נשארים: מונטאז' של שבוע בבונקר, אותם כסף ורכב, מפספסים את הסערה והקשר עם בן או בת הזוג נפגע.",
+  "אחרי המשימה הוריקנים נכנסים למזג האוויר האקראי של ליאונידה לתמיד."
+ ],
+ "needs": "כל פרק, ג'ייסון או לוצ'יה. אין סמן במפה בביקור הראשון. הביקור השני מתחיל רק מההודעה של פרדי.",
+ "notes": "המקורות חלוקים על הסכום ($6,250 ברוב המדריכים, $10,000 ב-Push Square, ו'$5,000 או $6,250' ב-gta6wiki.eu) ועל סדר דרכי הכניסה. במאגר המפה הבונקר נקרא 'Paranoid Prepper's Bunker' והרכב מסומן בנפרד כ-Freddie's Dubsta.",
+ "src": [
+  "vgc",
+  "htrgw",
+  "gtalab",
+  "psqb",
+  "gmaporg",
   "wikeu"
  ]
 }
