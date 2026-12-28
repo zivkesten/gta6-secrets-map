@@ -33,7 +33,7 @@ main{position:relative;flex:1;min-height:0}
 #listbtn{position:absolute;right:10px;top:10px;z-index:5;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13px}
 #zoom{position:absolute;left:10px;bottom:34px;display:flex;flex-direction:column;gap:6px;z-index:5}
 #zoom button{width:40px;height:40px;border-radius:10px;background:rgba(26,30,54,.95);border:1px solid var(--line);font-size:19px;line-height:1}
-#note{position:absolute;right:10px;bottom:24px;max-width:56%;font-size:10.5px;color:var(--mut);background:rgba(16,18,38,.78);padding:4px 8px;border-radius:8px;z-index:4;pointer-events:none;line-height:1.35}
+#note{position:absolute;right:10px;bottom:44px;max-width:56%;font-size:10.5px;color:var(--mut);background:rgba(16,18,38,.78);padding:4px 8px;border-radius:8px;z-index:4;pointer-events:none;line-height:1.35}
 /* markers */
 .pin{filter:drop-shadow(0 1px 2px rgba(0,0,0,.75))}
 .mlbl{background:rgba(12,14,32,.86);border:1px solid rgba(120,130,180,.45);color:#e7eaf6;font-size:11px;padding:1px 6px;border-radius:7px;box-shadow:none;white-space:nowrap;font-weight:600}
@@ -119,11 +119,19 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 /* ---------------- map ---------------- */
-const map=L.map("map",{crs:L.CRS.Simple,minZoom:-1,maxZoom:7,zoomSnap:0.25,zoomDelta:0.5,zoomControl:false,attributionControl:true,maxBounds:BOUNDS.pad(0.08),maxBoundsViscosity:1});
+const map=L.map("map",{crs:L.CRS.Simple,minZoom:-2,maxZoom:7,zoomSnap:0.25,zoomDelta:0.5,zoomControl:false,attributionControl:true,maxBounds:BOUNDS.pad(0.08),maxBoundsViscosity:1});
 map.attributionControl.setPrefix(false);
-function tileUrl(style){return BASE+"/tiles/"+style+"/{z}/{z},{y},{x}.webp";}
-let tiles=L.tileLayer(tileUrl("day"),{tileSize:256,minZoom:0,maxNativeZoom:5,noWrap:true,bounds:BOUNDS,
-  attribution:'מפת בסיס: <a href="https://gta6.fbritoferreira.com" target="_blank" rel="noopener">Open GTA 6 Map</a> · CC BY 4.0'}).addTo(map);
+const ATTR='מפת בסיס: <a href="https://gta6.fbritoferreira.com" target="_blank" rel="noopener">Open GTA 6 Map</a> · CC BY 4.0';
+function makeTiles(style){
+  const Cls=L.TileLayer.extend({
+    getTileUrl:function(c){
+      const dir=c.z<0?"tiles-low":"tiles";
+      return BASE+"/"+dir+"/"+style+"/"+c.z+"/"+c.z+","+c.y+","+c.x+".webp";
+    }
+  });
+  return new Cls("",{tileSize:256,minZoom:-2,maxNativeZoom:5,maxZoom:7,noWrap:true,bounds:BOUNDS,attribution:ATTR});
+}
+let tiles=makeTiles("day").addTo(map);
 map.fitBounds(BOUNDS,{padding:[16,16]});
 
 /* ---------------- markers ---------------- */
@@ -219,7 +227,7 @@ function buildFilters(){
   const kr=$("catRow");kr.innerHTML='<span class="lbl">סוג:</span>';
   Object.keys(CAT).forEach(c=>{const b=document.createElement("button");const on=st.cats.has(c);b.className="chip cat"+(on?" on":"");if(on){b.style.background=CAT[c][1];b.style.borderColor=CAT[c][1];}b.innerHTML=`<span class="dot" style="background:${CAT[c][1]}"></span>${CAT[c][0]}`;b.onclick=()=>{on?st.cats.delete(c):st.cats.add(c);buildFilters();applyFilter();};kr.appendChild(b);});
   const sb=document.createElement("button");sb.className="chip star"+(st.newOnly?" on":"");sb.innerHTML="★ החדשים (5)";sb.onclick=()=>{st.newOnly=!st.newOnly;buildFilters();applyFilter();};kr.appendChild(sb);
-  const nb=document.createElement("button");nb.className="chip"+(st.night?" on":"");nb.innerHTML=st.night?"🌙 מפת לילה":"☀️ מפת יום";nb.onclick=()=>{st.night=!st.night;map.removeLayer(tiles);tiles=L.tileLayer(tileUrl(st.night?"night":"day"),{tileSize:256,minZoom:0,maxNativeZoom:5,noWrap:true,bounds:BOUNDS,attribution:'מפת בסיס: <a href="https://gta6.fbritoferreira.com" target="_blank" rel="noopener">Open GTA 6 Map</a> · CC BY 4.0'}).addTo(map);buildFilters();};kr.appendChild(nb);
+  const nb=document.createElement("button");nb.className="chip"+(st.night?" on":"");nb.innerHTML=st.night?"🌙 מפת לילה":"☀️ מפת יום";nb.onclick=()=>{st.night=!st.night;map.removeLayer(tiles);tiles=makeTiles(st.night?"night":"day").addTo(map);buildFilters();};kr.appendChild(nb);
   const s=document.createElement("input");s.id="search";s.placeholder="חיפוש…";s.value=st.q;s.oninput=()=>{st.q=s.value.trim();applyFilter();};$("qRow").innerHTML="";$("qRow").appendChild(s);
   $("sub").textContent=(st.ch?("עד פרק "+st.ch):"כל הפרקים")+(st.newOnly?" · רק החדשים":"");
 }
