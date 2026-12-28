@@ -1,27 +1,38 @@
-# GTA 6 secret places map
+# מפת הסודות של GTA 6
 
-Interactive map of secret / hidden places in GTA 6 (weapons, vehicles, money, secrets),
-drawn to look like the in-game map of Leonida: the five counties, Vice City and its bay
-islands, Vice Beach, Lake Leonida, the Grassrivers swamps and the Leonida Keys down to
-Mile Zero Air Station. Filter by chapter (cumulative: "up to chapter N") and by type.
-Tap a pin for step-by-step instructions.
+מפה אינטראקטיבית של מקומות סודיים בליאונידה: נשקים, רכבים, כסף וסודות, על גבי מפת המשחק
+האמיתית (שכבת יום ושכבת לילה), עם סינון לפי פרק וסוג, חיפוש, הסבר צעד-אחר-צעד לכל מקום,
+וחיפוש "מה שווה ליד" לפי שם עיר או אזור.
 
-- `index.html` - the app (vanilla JS, no build, no dependencies).
-- `map.js` - the geography: hand-traced from the official Leonida map poster Rockstar
-  released on launch day, styled after the in-game pause map (dark water, coastline
-  outlines, county labels, route shields). Region-level accuracy.
-- `data.js` - all places. One object per place: `cats`, `ch` (earliest chapter or `null`
-  when no guide states it), `conf` (`multi` / `single` / `disputed`), `pos` (x,y on the
-  map space), `src`.
-- Place data collected 2026-11-26 from public guides (links are inside each place).
-  Nothing here comes from Rockstar.
+- `index.html` - האפליקציה (Leaflet + JS פשוט, בלי build).
+- `data.js` - כל המקומות: קטגוריות, פרק, רמת ביטחון במקור, קואורדינטות, מה מקבלים, צעדים ומקורות.
+- Leaflet 1.9.4 (BSD-2) נטען מ-unpkg, עם jsDelivr כגיבוי.
 
-## Decisions
-- Pins mark an area, not an exact spot - the guides themselves are region-level.
-- Chapter filter is cumulative. Places with no chapter in any guide are always shown and
-  marked "פרק לא ידוע".
-- Chapter 1-5 names from GameRant's mission list.
-- Unverified details stay flagged (single source / disputed) instead of being smoothed over.
+## מאיפה מגיעה המפה
 
-## Adding a place
-Append an object to `PLACES` in `data.js`. Pick `pos` in the 1400x1915 map space. No other change needed.
+מפת הבסיס היא **Open GTA 6 Map** של fbritoferreira - שכבת יום ושכבת לילה, זום 0-5,
+רשיון CC BY 4.0: <https://gta6.fbritoferreira.com> · <https://github.com/fbritoferreira/gta6>.
+האריחים נטענים ישירות מהשרת שלהם (הרשיון מתיר, והם מבקשים קרדיט עם קישור - הוא מופיע על המפה ועל README).
+הקואורדינטות של כל המקומות נלקחו ממאגר הנתונים שלהם (`data/locations.json`, `data/places.json`),
+שם כל מקום יושב על `x = (gx + 16384) / 32`, `y = (16384 - gy) / 32`, והמפה היא ריבוע של 1024 יחידות.
+
+## מקומות
+
+39 מקומות. 34 מהם מהגרסה הקודמת של המפה, שצוירו ביד על מפה סכמטית ועברו לקואורדינטות אמיתיות
+מהמאגר. חמישה חדשים (מסומנים ★) הם המשימות הסודיות שאומתו ב-28.12.2026 מול מדריכים כתובים:
+בית חג המולד בקיי לנטו, מלכודת השוטרים בקאפרי, מרתה וליל (בוני וקלייד), ההיאבקות בחמלט וג'ימי השיכור.
+
+לכל מקום: `cats`, `ch` (הפרק המוקדם ביותר, או `null` כשאין מקור שקובע), `conf`
+(`multi` / `single` / `disputed`), `prec` (`exact` = המקום המדויק קיים במאגר, `area` = הסמן ברמת אזור),
+`pos` (x,y במרחב 1024 היחידות), `reward`, `steps`, `needs`, `notes`, `src`.
+
+## החלטות
+
+- סמן כחול-אפור בפינה השמאלית התחתונה של הכרטיס אומר אם המיקום מדויק מהמאגר או רק אזור.
+- סינון הפרקים מצטבר: "עד פרק N". מקום בלי פרק במקורות מוצג תמיד ומסומן "פרק לא ידוע".
+- מרחקים בחיפוש "מה שווה ליד" הם הערכה: יחידת מפה אחת ≈ 32 מטר. לא נתון רשמי מהמשחק.
+- פרטים לא מאומתים נשארים מסומנים (מקור יחיד / מקורות חלוקים), לא מוחלקים.
+
+## להוסיף מקום
+
+להוסיף אובייקט ל-`PLACES` ב-`data.js` עם `pos` במרחב 1024 היחידות. אין צורך בשינוי בקוד.
