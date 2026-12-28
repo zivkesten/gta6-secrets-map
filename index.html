@@ -5,8 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#12142a">
 <title>מפת הסודות של GTA 6</title>
-<link rel="preconnect" href="https://gta6.fbritoferreira.com" crossorigin>
-<link rel="dns-prefetch" href="https://gta6.fbritoferreira.com">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
 <style>
@@ -121,23 +119,17 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 /* ---------------- map ---------------- */
-const map=L.map("map",{crs:L.CRS.Simple,minZoom:-1,maxZoom:7,zoomSnap:0.25,zoomDelta:0.5,zoomControl:false,attributionControl:true,maxBounds:BOUNDS.pad(0.08),maxBoundsViscosity:1});
+const map=L.map("map",{crs:L.CRS.Simple,minZoom:-2,maxZoom:7,zoomSnap:0.25,zoomDelta:0.5,zoomControl:false,attributionControl:true,maxBounds:BOUNDS.pad(0.08),maxBoundsViscosity:1});
 map.attributionControl.setPrefix(false);
 const ATTR='מפת בסיס: <a href="https://gta6.fbritoferreira.com" target="_blank" rel="noopener">Open GTA 6 Map</a> · CC BY 4.0';
-/* The community tiles are 1024 px images. Drawn at 256 px each (Leaflet's default) every screen
-   pulls 4x more pixels than it can show, which is what made zooming slow on a phone. 512 px tiles
-   show the same images at half that cost and need a quarter of the requests, so the folder we ask
-   for is one level coarser than the map zoom. */
 function makeTiles(style){
   const Cls=L.TileLayer.extend({
     getTileUrl:function(c){
-      const f=Math.max(-2,Math.min(5,c.z-1));
-      const dir=f<0?"tiles-low":"tiles";
-      return BASE+"/"+dir+"/"+style+"/"+f+"/"+f+","+c.y+","+c.x+".webp";
+      const dir=c.z<0?"tiles-low":"tiles";
+      return BASE+"/"+dir+"/"+style+"/"+c.z+"/"+c.z+","+c.y+","+c.x+".webp";
     }
   });
-  return new Cls("",{tileSize:512,minZoom:-2,maxNativeZoom:6,maxZoom:7,noWrap:true,bounds:BOUNDS,attribution:ATTR,
-    updateWhenZooming:false,updateWhenIdle:true,keepBuffer:2});
+  return new Cls("",{tileSize:256,minZoom:-2,maxNativeZoom:5,maxZoom:7,noWrap:true,bounds:BOUNDS,attribution:ATTR});
 }
 let tiles=makeTiles("day").addTo(map);
 map.fitBounds(BOUNDS,{padding:[16,16]});
@@ -234,7 +226,7 @@ function buildFilters(){
   mk("הכל",0);for(let i=1;i<=5;i++)mk("עד פרק "+i,i);
   const kr=$("catRow");kr.innerHTML='<span class="lbl">סוג:</span>';
   Object.keys(CAT).forEach(c=>{const b=document.createElement("button");const on=st.cats.has(c);b.className="chip cat"+(on?" on":"");if(on){b.style.background=CAT[c][1];b.style.borderColor=CAT[c][1];}b.innerHTML=`<span class="dot" style="background:${CAT[c][1]}"></span>${CAT[c][0]}`;b.onclick=()=>{on?st.cats.delete(c):st.cats.add(c);buildFilters();applyFilter();};kr.appendChild(b);});
-  const sb=document.createElement("button");sb.className="chip star"+(st.newOnly?" on":"");sb.innerHTML="★ החדשים (5)";sb.onclick=()=>{st.newOnly=!st.newOnly;buildFilters();applyFilter();};kr.appendChild(sb);
+  const sb=document.createElement("button");sb.className="chip star"+(st.newOnly?" on":"");sb.innerHTML="★ החדשים ("+PLACES.filter(p=>p.star).length+")";sb.onclick=()=>{st.newOnly=!st.newOnly;buildFilters();applyFilter();};kr.appendChild(sb);
   const nb=document.createElement("button");nb.className="chip"+(st.night?" on":"");nb.innerHTML=st.night?"🌙 מפת לילה":"☀️ מפת יום";nb.onclick=()=>{st.night=!st.night;map.removeLayer(tiles);tiles=makeTiles(st.night?"night":"day").addTo(map);buildFilters();};kr.appendChild(nb);
   const s=document.createElement("input");s.id="search";s.placeholder="חיפוש…";s.value=st.q;s.oninput=()=>{st.q=s.value.trim();applyFilter();};$("qRow").innerHTML="";$("qRow").appendChild(s);
   $("sub").textContent=(st.ch?("עד פרק "+st.ch):"כל הפרקים")+(st.newOnly?" · רק החדשים":"");

@@ -1,6 +1,7 @@
 // GTA 6 secret places. Coordinates from the Open GTA 6 Map dataset (CC BY 4.0,
 // https://github.com/fbritoferreira/gta6), checked against the written guides listed in SRC.
-// The five quests marked isNew were verified on 2026-12-28 (see each place's notes).
+// The twelve places marked isNew were verified on 2026-12-28 against two or more written guides
+// (see each place's notes). Coordinates come from the same Open GTA 6 Map dataset.
 // cat: weapon | vehicle | money | secret.  ch: earliest chapter (1-5) or null when no source states it.
 // conf: multi = two or more guides agree, single = one guide only, disputed = guides disagree.
 // prec: exact = the dataset has this exact place, area = the pin marks the area only.
@@ -153,7 +154,47 @@ window.SRC = {
   "jm3": [
     "GTA Registry (Jimmy)",
     "https://gtaregistry.com/event/drunken-sailor-jimmy"
-  ]
+  ],
+  "polybe": [
+ "Polygon (Black Eagle warehouse)",
+ "https://www.polygon.com/gta-6-black-eagle-warehouse-safe-code-location/"
+],
+  "psq": [
+ "Push Square (Marbelle Hotel)",
+ "https://www.pushsquare.com/guides/gta-6-haunted-hotel-walkthrough"
+],
+  "htr": [
+ "Hold To Reset (Hyde Island)",
+ "https://holdtoreset.com/how-to-survive-hyde-island-in-gta-6-and-get-the-island-poacher-ff-50/"
+],
+  "rthb": [
+ "Rare Thief (Russo bunkers)",
+ "https://rarethief.com/gta-vi-president-russos-bunker-guide/"
+],
+  "rthy": [
+ "Rare Thief (Belpoint yacht)",
+ "https://rarethief.com/gta-vi-belpoint-yacht-safe-code-and-bg-ark-royal-ashore-watch/"
+],
+  "grq": [
+ "Game Rant (Spiderweb Coquette)",
+ "https://gamerant.com/gta-6-key-lento-party-house-safe-code-spiderman-car-spiderweb-coquette/"
+],
+  "boom": [
+ "GTA BOOM (Spiderweb Coquette)",
+ "https://www.gtaboom.com/gta-6-spiderweb-coquette-location-9c11"
+],
+  "wikeu": [
+ "gta6wiki.eu (secret locations)",
+ "https://gta6wiki.eu/guides/gta-6-secret-locations/"
+],
+  "wikidb": [
+ "GTA6 WikiDB (secret locations)",
+ "https://gta6wikidb.com/guides/gta-6-secret-locations/"
+],
+  "vcmw": [
+ "vicecitymapguide (secret weapons)",
+ "https://vicecitymapguide.com/guides/gta-6-secret-weapons-locations/"
+]
 };
 
 window.AREAS = [{"n":"Vice City","x":483.5,"y":507.5,"c":1124},{"n":"Vice Beach","x":565.8,"y":476.2,"c":409},{"n":"Port Gellhorn","x":312.2,"y":393.9,"c":314},{"n":"Key Lento","x":435.1,"y":693.2,"c":235},{"n":"Hamlet","x":430.4,"y":613.8,"c":166},{"n":"Ambrosia","x":425.6,"y":384.9,"c":132},{"n":"Capri","x":303.9,"y":506.5,"c":100},{"n":"Watson Bay","x":361.2,"y":605.8,"c":87},{"n":"Waning Sands","x":506.6,"y":387.1,"c":77},{"n":"Ocean Beach, Vice Beach","x":567.8,"y":484.5,"c":61},{"n":"Gellhorn International Raceway","x":310.8,"y":449.1,"c":61},{"n":"Mariana County","x":383.7,"y":652.5,"c":43},{"n":"Lummox County","x":419.5,"y":294.4,"c":42},{"n":"Kelly County","x":354,"y":401,"c":41},{"n":"Downtown, Vice City","x":492.5,"y":514.6,"c":38},{"n":"Crosstown, Vice City","x":492.4,"y":472.5,"c":31},{"n":"Rockridge, Vice City","x":470.6,"y":487.3,"c":26},{"n":"Gloriana Key","x":530.4,"y":569.7,"c":25},{"n":"Vice-Dale County","x":517.6,"y":465.6,"c":25},{"n":"Leonida","x":418,"y":403,"c":22},{"n":"Southside, Vice City","x":452.7,"y":583.3,"c":19},{"n":"Stockyard, Vice City","x":500,"y":456.5,"c":18},{"n":"Salton, Vice City","x":463.3,"y":516.8,"c":17},{"n":"Allied Crystal, Ambrosia","x":424.5,"y":395.5,"c":17},{"n":"Leonard County","x":489.1,"y":389,"c":16},{"n":"Catalan Key","x":512.3,"y":567.4,"c":15},{"n":"Vice City International Airport","x":436.2,"y":528.8,"c":15},{"n":"Shore Dr, Ocean Beach, Vice Beach","x":572.5,"y":495.3,"c":14},{"n":"Tequesta, Vice City","x":484.9,"y":549.5,"c":14},{"n":"Vice Decor District, Vice City","x":505.5,"y":443.1,"c":12},{"n":"Port Vice City","x":547.7,"y":530.8,"c":11},{"n":"Little Cuba, Vice City","x":474.5,"y":511.9,"c":10},{"n":"SW 4th St, Vice Beach","x":557.9,"y":456.8,"c":10},{"n":"Peregrine Bay","x":463,"y":627.5,"c":9},{"n":"La Perle, Vice City","x":481.9,"y":465.2,"c":9},{"n":"Washington Beach, Vice Beach","x":567.1,"y":442.5,"c":8},{"n":"Belville","x":480,"y":423.4,"c":8},{"n":"Bayside, Vice City","x":499.2,"y":479.7,"c":8},{"n":"Prison, Hamlet","x":427.1,"y":600.5,"c":8},{"n":"Rialto Islands","x":516.1,"y":474.2,"c":7},{"n":"Catalan Blvd, Downtown, Vice City","x":497.2,"y":517,"c":7},{"n":"Calderone Ave, Southside, Vice City","x":454.7,"y":570.1,"c":7},{"n":"El Joven Blvd, Southside, Vice City","x":460,"y":577.4,"c":7},{"n":"Tequesta Retreat, Vice City","x":504.1,"y":546,"c":6},{"n":"Route 1, Key Lento","x":416.4,"y":716.8,"c":6},{"n":"Millport","x":479.2,"y":309.2,"c":6},{"n":"Shoreline, Vice City","x":508.4,"y":510,"c":4},{"n":"Balsero, Vice City","x":447.5,"y":489.6,"c":4},{"n":"Decor District, Vice City","x":502.8,"y":442.1,"c":4}];
@@ -1380,5 +1421,267 @@ window.PLACES = [
    "jm2",
    "jm3"
   ]
- }
+ },
+{
+ "id": "marbelle",
+ "name": "Marbelle Hotel (Silent Hill)",
+ "he": "המלון הרדוף Marbelle (סייל'נט היל)",
+ "region": "NW 8th St, Crosstown, Vice City",
+ "cats": [
+  "money",
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  491.8,
+  490.8
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "כספת 955214: כ-$354 במזומן ושעון יוקרה Crowex Ambassador 'Breakfast' (נכנס לארון, לא נמכר)",
+  "כרטיס אספנות Death of Swallow (Purple) בקומה העליונה"
+ ],
+ "steps": [
+  "מגיעים ל-Crosstown בוייס סיטי, לרחוב NW 8th, ממש ממערב ל-Pizza Pete. הבניין נטוש.",
+  "נכנסים מהדלת האחורית (החזית סגורה). עוברים ליד הכספת בקומת הקרקע בלי לפתוח אותה עדיין, ועולים במדרגות לקומה העליונה.",
+  "בקומה העליונה דלת נפתחת מעצמה. נכנסים, עוברים לחדר עם המיטה והשידה ואוספים את הכרטיס.",
+  "יורדים שוב, מנסים לצאת כמו שנכנסתם, ואז עולים שוב ויוצאים החוצה. העולם משתנה: ערפל, אזעקה ו-'Get Out' על המסך.",
+  "על הגג מונח פתק. קוראים אותו עד הסוף ומקבלים את הקוד 955214 ואת הרקע של מה שקרה כאן.",
+  "יורדים לכספת בקומת הקרקע, מקישים 955214, ולוקחים את הכסף ואת השעון. ברגע שיוצאים מהאזור הערפל מתפזר."
+ ],
+ "needs": "אין דרישת פרק במקורות. נכנסים ברגל, בלי רכב מיוחד.",
+ "notes": "המקורות חלוקים על גובה המזומן: Push Square מדווח $354, ו-gta6wiki.eu ו-wikiDB כותבים 'כמה אלפים'. הקוד והשעון זהים בכולם. לפי Push Square אפשר לחזור לכספת גם בלי לסיים את האירוע.",
+ "src": [
+  "psq",
+  "wikeu",
+  "wikidb"
+ ]
+},
+{
+ "id": "blackeagle",
+ "name": "Black Eagle warehouse",
+ "he": "מחסן Black Eagle (בלסרו)",
+ "region": "Balsero, Vice City (ליד חנות Black Eagle)",
+ "cats": [
+  "weapon"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  430.8,
+  468.9
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Black Eagle Import Kalinga .50, אקדח ייחודי מהכספת, ועוד $4,652 במזומן",
+  "Black Eagle Import M306 TMR, רובה ייחודי על שולחן מאחורי הארגזים (ומשגר H-AT לידו)"
+ ],
+ "steps": [
+  "נוסעים לבלסרו, צפון-מערב לוייס סיטי. המחסן צמוד לחנות Black Eagle (Ammu-Nation). מתחילים בחנות.",
+  "בחנות עוברים מאחורי הדלפק לדלת 'Staff only', מתכופפים כדי לא להיתפס, ומרימים את הפתק על הלוח. עליו ציור של מטרת ירי עם מספרים בעיגול, ובאותו חדר יש מטרה מתאימה — ממנה קוראים את הקוד 789987.",
+  "יוצאים למחסן. שתי דרכים פנימה: הדלת הראשית (יראו אתכם) או סולם בצד דרום-מזרחי, קפיצה לגג החנות וירידה לחצר שבין הבניינים לדלת אחורית שקטה.",
+  "בפנים, בצד צפון-מערבי, חדר קטן עם קודן. מקישים 789987 ונכנסים לחדר המחשב.",
+  "במחשב מתחברים וקוראים את הפתק עם התאריך הסודי. זה הקוד לכספת: 031462.",
+  "פותחים את הכספת שליד המחשב: Kalinga .50, תחמושת ו-$4,652.",
+  "לפני שיוצאים: באזור המגודר מאחור יש מלגזה. מזיזים איתה את הארגזים במזרח החדר, עוברים במעבר הקצר, ולוקחים מהשולחן את ה-M306 TMR (ועל הדרך משגר H-AT)."
+ ],
+ "needs": "לוצ'יה (כך בכל הצילומים במקורות ובמדריך vicecitymapguide). אין דרישת פרק. יש שומרים בחנות ובמחסן — אפשר להתגנב או לירות.",
+ "notes": "Polygon ו-GTA6 WikiDB נותנים את אותם שני קודים (789987 לחדר, 031462 לכספת). אם קוד לא עובד, המקורות אומרים שהפתק והמחשב תמיד מציגים אותו.",
+ "src": [
+  "polybe",
+  "wikeu",
+  "wikidb"
+ ]
+},
+{
+ "id": "sharktooth",
+ "name": "Presidential bunker, Sharktooth Island",
+ "he": "הבונקר הנשיאותי באי Sharktooth",
+ "region": "Sharktooth Island, Leonard County (צפונית ל-Waning Sands)",
+ "cats": [
+  "weapon",
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  516.2,
+  346.2
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Russo's 1922, אקדח נשיאותי ייחודי מהכספת",
+  "התמונה בכספת: הקוד והמיקום של הבונקר השני (הטנק) ליד Big Pine"
+ ],
+ "steps": [
+  "מתחילים באנדרטת ג'ו סי ראסו בוייס סיטי: פארק המים בקצה הצפוני של החוף המזרחי, שורת דגלים וקיר אבן. שם יושב חוסה ברמודס, מסומן 'Stranger'. עונים 'What really happened?' ואז 'Russo?'.",
+  "הוא שולח לדירה שלו בליטל קובה, NW 4th Ave, בניין סלמון עם דגלי קובה במרפסת, קומה עליונה. בפנים מסתכלים בהכל: תרשים הבונקר, הלוח, הסליל, התמונה והטלפון — במיוחד בגב התמונה, שם רמז שהתאריך חשוב.",
+  "נוסעים לאי Sharktooth, אי חולי קטן מול הקצה של האזור שמסומן Little Hardin Island. שוחים מהסלעים שבקצה, שחייה קצרה.",
+  "הבונקר בעצים בחצי המערבי של האי: מבנה בטון עגול עם גרפיטי ודלת אדומה חלודה. הקודן משמאל לדלת — 010317.",
+  "בפנים חשוך לגמרי. מפעילים פנס מהציוד, הולכים במנהרה ופונים ימינה לתיבת החשמל עם שלט High Voltage ומדליקים.",
+  "חוזרים לכיוון השני לחדר הראשי עם המיטות, השולחן והטלוויזיה. הכספת היא TitanVault ליד הטלוויזיה, קוד 2975. בפנים האקדח והתמונה עם הקוד של הבונקר הבא."
+ ],
+ "needs": "אין דרישת פרק. חובה קודם לדבר עם חוסה ולבקר בדירה, אחרת הקודן לא מגיב.",
+ "notes": "Rare Thief (ביקור מתועד), gta6wiki.eu ו-wikiDB מסכימים על שלושת הקודים. vicecitymapguide מוסיף שהאקדח ייחודי (דרך Game Rant ו-Beebom).",
+ "src": [
+  "rthb",
+  "wikeu",
+  "vcmw"
+ ]
+},
+{
+ "id": "bigpine",
+ "name": "Tank bunker (IAA Black Site), Big Pine",
+ "he": "בונקר הטנק ליד Big Pine",
+ "region": "Big Pine, Mariana County (מערבית ל-Grassrivers)",
+ "cats": [
+  "vehicle",
+  "weapon"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  334.5,
+  562.4
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "טנק חינם שיוצא מהבונקר (וחוזר למי שמאבד אותו, לפי gta6wiki.eu)",
+  "Cold War 556, רובה ייחודי בקיר האחורי של ההאנגר",
+  "Brainwasher, אקדח ייחודי מאחורי התוכנית האופציונלית Brainwashing Program"
+ ],
+ "steps": [
+  "זה הבונקר השני בשרשרת של ראסו. מגיעים רק אחרי שפתחתם את הכספת בבונקר ב-Sharktooth Island (קוד 2975) וקראתם את התמונה.",
+  "נוסעים לאזור Big Pine בצפון מחוז מריאנה, מערבית ל-Grassrivers. הבונקר הוא צוהר באדמה ביער, לא בניין.",
+  "מקישים בצוהר 085355 ויורדים בפנים.",
+  "בפנים מפעילים את החשמל, נכנסים לחדר הבקרה ולוחצים על הכפתור האדום. שער ההאנגר נפתח, והטנק עומד שם — עולים ונוסעים החוצה.",
+  "לפני שיוצאים: בקיר האחורי של ההאנגר מונח ה-Cold War 556. יש גם חדר צדדי עם תוכנית שטיפת המוח — מי שמשלים אותה מקבל את אקדח ה-Brainwasher."
+ ],
+ "needs": "אחרי בונקר Sharktooth. אין דרישת פרק במקורות.",
+ "notes": "הקוד 085355 זהה ב-Rare Thief, gta6wiki.eu ו-wikiDB. ה-Cold War 556 חוזר גם ב-vicecitymapguide. נקודת הצוהר במאגר המפה מסומנת מדויק (easter-egg-325), והטנק עצמו מסומן בנפרד.",
+ "src": [
+  "rthb",
+  "wikeu",
+  "vcmw"
+ ]
+},
+{
+ "id": "hyde",
+ "name": "Hyde Island manhunt (Island Poacher FF-50)",
+ "he": "הצייד באי Hyde (רובה Island Poacher FF-50)",
+ "region": "Hyde Island, Partridge Bay / East Lummox County",
+ "cats": [
+  "weapon",
+  "money"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  425.1,
+  231.8
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Island Poacher FF-50, רובה צלפים כבד ייחודי מגופת הצייד",
+  "$20,000 במזח הסירות במערב האי, יחד עם כל הציוד שלקחו מכם"
+ ],
+ "steps": [
+  "מגיעים לאי לבד — ג'ייסון או לוצ'יה, לא שניהם. האי בצורת סהר בקצה הצפוני של המפה, בשפך נהר Moreau, צפון-מזרחית ל-Bonanza. שוחים או באים בסירה ונוחתים בצד הדרום-מערבי.",
+  "תוך שניות חוטפים חץ הרדמה ומתעוררים בתוך מכולה אדומה עם קולר נפץ על הצוואר. הכל נלקח: נשקים, כסף וטלפון.",
+  "הדלת נפתחת ויש 10 שניות לזוז. רצים ישר לביתן המואר ולוקחים מהשולחן האדום את אקדח Nipper .38 עם שני כדורים בלבד — אותם שומרים לכלב הצייד, שמסומן באור אדום על הקולר.",
+  "ממשיכים בין הביתנים המוארים ואוספים תחמושת (MK Longshot shotgun עם שני כדורים) ואדרנלין. לא יוצאים מהמסלול ולא מהאי: הקולר מתפוצץ.",
+  "כשהצייד מופיע — קודם הכלב, אחר כך הוא. הוא עם שריון (בערך 10 פגיעות ראש), ומזהים אותו לפי הזוהר הירוק של משקפי הלילה. עם אדרנלין ומרחק זה אפשרי.",
+  "אחרי שהוא נופל מרימים את ה-Island Poacher FF-50 מגופתו, הולכים למזח הסירות בחוף המערבי, ושם מחכים כל הציוד ו-$20,000."
+ ],
+ "needs": "לבד, בלי בן או בת הזוג. אין דרישת פרק. אפשר למות ולנסות שוב — האירוע לא נסגר.",
+ "notes": "יש כניסה שנייה: לפגוש אישה שצריכה עזרה להעמיס ספה, היא מפילה אתכם ואתם מתעוררים במכולה. Hold To Reset מתעד את כל המסלול; gta6wiki.eu ו-vicecitymapguide (דרך GameSpot, Dexerto ו-TheGamer) מאשרים את הפרס.",
+ "src": [
+  "htr",
+  "wikeu",
+  "vcmw"
+ ]
+},
+{
+ "id": "belpoint",
+ "name": "Wrecked yacht, Belpoint Island",
+ "he": "היאכטה הטבועה בבלפוינט",
+ "region": "Belpoint Island (דרום-מערב לקאפרי)",
+ "cats": [
+  "money",
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  250.7,
+  521.7
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "B&G Ark Royal Ashore, שעון יוקרה (Steel Blue) שנכנס לארון ואי אפשר למכור",
+  "כ-$153 במזומן בכספת"
+ ],
+ "steps": [
+  "מגיעים לאי Belpoint, שמסומן במפה מדרום-מערב לקאפרי. הדרך הנוחה: מסוק מהליפד על גג New Quay Plaza בוייס סיטי, או ג'ט סקי מחופי דרום קאפרי.",
+  "הקצה הדרומי של האי מתעקל כמו וו סביב לגונה קטנה. היאכטה שוכבת על הצד במים הרדודים בצד הצפוני של הלגונה, על קצה לשון יבשה מיוערת. מהיבשה רואים רק את הגוף הלבן.",
+  "נכנסים מהחלק האחורי של היאכטה: הסיפון עומד עכשיו כמו קיר, ודרך הדלת הפתוחה שלידו נכנסים פנימה. המים בפנים רדודים.",
+  "בפנים מחפשים ציור ירוק על הקיר. ליד הפינה השמאלית-עליונה שלו כתוב בכתב יד הקוד 731997.",
+  "הכספת היא TitanVault בקיר המחופה עץ ליד הציור. מקישים 731997 ומקבלים את השעון ואת המזומן."
+ ],
+ "needs": "אין דרישת פרק. כדאי פנס — התא מוצף וסגור.",
+ "notes": "Rare Thief בדק ואין מחיר לשעון ואי אפשר למכור אותו, אז כל מי שמבטיח '2 מיליון דולר' טועה. gta6wiki.eu כותב 'כ-$150', Rare Thief $153. הקוד זהה בשניהם.",
+ "src": [
+  "rthy",
+  "wikeu"
+ ]
+},
+{
+ "id": "coquette",
+ "name": "Spiderweb Coquette (Key Lento party house)",
+ "he": "קוקואט העכביש (בית המסיבות בקיי לנטו)",
+ "region": "Dolphin Dr, Key Lento (הקצה הצפון-מזרחי)",
+ "cats": [
+  "vehicle"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  453.6,
+  678.9
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Invetero Spiderweb Coquette אדום, רכב ייחודי במוסך (רישום $8,750, מכירה $11,200)",
+  "כרטיס האספנות Lionel Taber (Los Santos Pounders) בשירותים, מגזין Pêche 2 ושעון Novak Laurent Alcázar בקומה העליונה"
+ ],
+ "steps": [
+  "מסמנים דרך לקצה הצפון-מזרחי של קיי לנטו. הבית היחיד שנכנסים אליו שם הוא בית עץ מוגבה עם מדרגות בצד שמאל, ועם דקורציית לוטרה ירוקה ליד הדלת.",
+  "עולים במדרגות ונכנסים. על הקיר מימין לכניסה לוח House Rules, והראשון בו: 'Stay out of the garage'.",
+  "על השולחן משמאל לכניסה יש פטריות וצילום של הרכב, ועל הצילום כתוב התאריך. זה הקוד: 092319.",
+  "ממשיכים במסדרון: בחדר עם הצב המתנפח יש עשב, בשירותים הכרטיס של Lionel Taber, ובחדר הראשון משמאל מגזין ושעון.",
+  "יורדים למוסך, מקישים 092319 בקודן שליד דלת המוסך האחורית, והקוקואט בפנים. לוקחים ונוסעים."
+ ],
+ "needs": "אין דרישת פרק. רישום הרכב $8,750, פחות משווי המכירה $11,200.",
+ "notes": "Game Rant (25.11) ו-GTA BOOM (18.12, מדריך עם משחק מתועד) נותנים את אותו קוד ומתארים את אותו בית; gta6wiki.eu מוסיף שהמגזין והשעון באותו בית. זה רכב אחר מה-Coquette D10 של Randy.",
+ "src": [
+  "grq",
+  "boom",
+  "wikeu"
+ ]
+}
 ];
