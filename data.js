@@ -214,6 +214,26 @@ window.SRC = {
   "gmaporg": [
  "gta-6-map.org (hurricane + gold G Wagon)",
  "https://gta-6-map.org/hurricane/"
+],
+  "leonida": [
+ "The Leonida (Hog Stars Garage, נבדק במשחק)",
+ "https://theleonida.com/guides/gta-6-hog-stars-garage"
+],
+  "brief6": [
+ "GTA6 Briefing (Hog Stars Garage)",
+ "https://gta6briefing.com/map/hog-stars-garage"
+],
+  "vicecar": [
+ "Vice (הרכב הממוגן)",
+ "https://www.vice.com/en/article/gta-6-bulletproof-car-location/"
+],
+  "g6life": [
+ "GTA6 Life (Devil's Rope Gauntlet)",
+ "https://gta6-life.com/en/guides/gta-6-devils-rope-gauntlet/"
+],
+  "gdojo": [
+ "GTA Dojo (Devil's Rope Gauntlet)",
+ "https://gtadojo.com/guides/how-to-get-devils-rope-gauntlet"
 ]
 };
 
@@ -1750,6 +1770,50 @@ window.PLACES = [
   "psqb",
   "gmaporg",
   "wikeu"
+ ]
+},
+{
+ "id": "hogstars",
+ "name": "Hog Stars Garage (Devil's Rope Gauntlet)",
+ "he": "מוסך Hog Stars (הגאונטלט הממוגן)",
+ "region": "Acacia St, Ambrosia (ליד Allied Crystal ו-Pay 'n' Spray)",
+ "cats": [
+  "vehicle",
+  "weapon",
+  "money"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  425.5,
+  384.9
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Bravado Devil's Rope Gauntlet, גאונטלט Hellfire עם עטיפת תיל ומגן מפני ירי (לא מפני פיצוצים), בלי גשש",
+  "$4,150 קריסטל ועוד כסף על שולחן הקלפים, על שולחן המשרד ובכספת שנפתחת בלי קוד",
+  "השוטגן הייחודי Final Chapter Shortstraw, ועוד רובה Moreland 850 על שולחן העבודה"
+ ],
+ "steps": [
+  "מגיעים לאמברוזיה, לרחוב Acacia, למוסך של כנופיית Final Chapter, ליד מפעל Allied Crystal ומצפון ל-Pay 'n' Spray. רוקסטאר לא מסמנת אותו בשם במפה.",
+  "נכנסים מאחור: חוצים את החצר המכוסה צמחייה ומטפסים בסולם המתכת השחור שעל הקיר האחורי, ליד דלת 'Employees Only Beyond This Point'.",
+  "על גג הפח יש כמה חלונות גג, ואחד מהם עם המכסה פתוח. יורדים דרכו ונוחתים בתוך המוסך. ברגע שנוחתים המפה מציגה 'Hog Stars'.",
+  "הרכב, Bravado Devil's Rope Gauntlet, עומד ממש שם ליד אופנוע. משאירים אותו לסוף.",
+  "בפנים יש בדרך כלל חברי Final Chapter חמושים. אפשר להיכנס בקרב, או לעשות מה שמדריך אחד תיעד: להגיע עם כוכבי מבוקש, לתת למשטרה לנקות את המוסך מהכנופיה, ולחזור לשטח ריק.",
+  "בטרקלין: קריסטל על שולחן הקפה (חמש חבילות של $830, $4,150 בסך הכול), השוטגן Final Chapter Shortstraw על מעמד מתחת לאפוד הממוסגר, Moreland 850 על שולחן העבודה, כסף על שולחן הקלפים ועל שולחן העבודה במשרד, וכספת במשרד שנפתחת ב-Break Open בלי קוד.",
+  "יוצאים מהשער הקדמי או מהשער הצפוני ונוסעים ל-Pay 'n' Spray הסמוך. רישום עולה $8,500 וצריך מקום פנוי בחניה.",
+  "בלי רישום זה רכב גנוב רגיל. מכירה להזמנה של Randy (Gauntlet Hellfire) מוציאה אותו מהמשחק לתמיד; שווי מכירה כ-$21,890."
+ ],
+ "needs": "כל פרק (המדריך שבדק במשחק עשה את זה בפרק 3). לא צריך Key Cloner. רישום $8,500 ומקום פנוי בחניה.",
+ "notes": "המקורות חלוקים על המיגון: PC Gamer כותב שהצמיגים לא ממוגנים, Radio Times מייחס לו צמיגים חסינים, ו-GameSpot כותב שהצמיגים מתרוקנים והחלונות הצדדיים מתנפצים. KeenGamer והמקור שמצטט אותו ממליצים להשאיר חלונות וצמיגים מקוריים עד שיודעים שחלקים חדשים שומרים על המיגון. זה מקום אחר מ-Biker Hideout (The Thirsty Wolf) שכבר במפה — מוסך אחר של אותה כנופיה.",
+ "src": [
+  "leonida",
+  "brief6",
+  "vicecar",
+  "g6life",
+  "gdojo"
  ]
 }
 ];
