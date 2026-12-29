@@ -262,6 +262,22 @@ window.SRC = {
   "gtalabmill": [
  "GTALAB (Hostile Super400)",
  "https://www.gtalab.gg/en/guides/hostile-super400-mill-station-radar-base"
+],
+  "dexgrass": [
+ "Dexerto (Voice in the Tall Grass)",
+ "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/the-voice-in-the-tall-grass/"
+],
+  "noobgrass": [
+ "NoobFeed (cornfield ghost)",
+ "https://www.noobfeed.com/articles/gta-6-cornfield-ghost-easter-egg"
+],
+  "keengrass": [
+ "KeenGamer (cornfield ghost child)",
+ "https://www.keengamer.com/articles/guides/gta-6-cornfield-ghost-child-location-and-walkthrough/"
+],
+  "scopegrass": [
+ "GTA Scoop (In the Tall Grass)",
+ "https://gtascoop.com/guides/gta-6-in-the-tall-grass-easter-egg/"
 ]
 };
 
@@ -1966,6 +1982,45 @@ window.PLACES = [
   "vulkk",
   "htrmill",
   "gtalabmill"
+ ]
+},
+{
+ "id": "tallgrass",
+ "name": "The Voice in the Tall Grass",
+ "he": "הקול בשדה הקנה (In the Tall Grass)",
+ "region": "Cane fields north of Belville, Leonard County",
+ "cats": [
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  466.1,
+  390.0
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "אין פרס: בלי כסף, נשק או פריט, רק הסצנה עצמה",
+  "הקלטת הדיאלוג נשמרת בתפריט Brief > Dialogue, אם מפספסים שורה"
+ ],
+ "steps": [
+  "נוסעים לשדות הקנה ממש צפונית לבלוויל, מחוז לנארד. במפה זה בין אמברוזיה ל-Waning Sands, דרומית לאגם ליאונידה.",
+  "מגיעים לבד (מתפצלים מבן או בת הזוג), ברגל, בין 2:30 ל-4:30 לפנות בוקר במשחק. אם עדיין יום, ישנים עד הלילה בספה קרובה.",
+  "חונים על שביל העפר שבצד הצפוני של השדה ויורדים מהרכב. מפעילים פנס.",
+  "נכנסים לשדה וצועדים לאורך השביל. כשערפל סמיך מתגלגל על הקנה, זה עובד.",
+  "שומעים קול של ילדה שקוראת לעזרה. בג'ייסון היא קוראת mister, ובלוצ'יה lady או miss.",
+  "לוחצים L3+R3 (Focus). מופיעות טבעות לבנות במקום שממנו הקול מגיע. הולכים לשם ומפעילים Focus שוב בכל פעם שהיא עוברת מקום.",
+  "אם הולכים לכיוון הלא נכון הקול מתעצבן, ובסוף יש צרחה ו-It's too late. אין פרס בסוף, וזה כל האירוע."
+ ],
+ "needs": "ברגל, לבד, עם פנס, בין 2:30 ל-4:30 לפנות בוקר במשחק (יש מדריך שכותב שהחל מ-23:00 השדה שקט).",
+ "notes": "ארבעה מדריכים כתובים מתארים את אותו אירוע: Dexerto, NoobFeed, KeenGamer ו-GTA Scoop. GTA Scoop עדיין מסמן את זה כשמועה כי רק מדריך אחד תיעד ריצה מלאה, והאחרים מתארים את זה כעובד. זה לא האירוע של Ghost Lady בלומקס קאונטי, שמפחידה אתכם בתוך האוטו.",
+ "src": [
+  "dexgrass",
+  "noobgrass",
+  "keengrass",
+  "scopegrass"
  ]
 }
 ];
