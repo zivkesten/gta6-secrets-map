@@ -192,7 +192,7 @@ function select(id,fly){
   st.sel=id;
   $("pt").textContent=p.he;$("pe").textContent=p.name+" · "+p.region;
   const prec=p.prec==="exact"?'<span class="tag exact">מיקום מדויק</span>':'<span class="tag area">מיקום ברמת אזור</span>';
-  $("ptags").innerHTML=(p.isNew?'<span class="tag new">חדש · אומת 28.12</span>':"")+
+  $("ptags").innerHTML=(p.isNew?'<span class="tag new">חדש</span>':"")+
     p.cats.map(c=>`<span class="tag" style="border-color:${CAT[c][1]}">${CAT[c][0]}</span>`).join("")+
     `<span class="tag ${p.conf}">${CONF[p.conf]}</span>`+prec+
     `<span class="tag">${p.ch?"מפרק "+p.ch+" · "+CHAPTERS[p.ch]:"פרק לא ידוע"}</span>`;
