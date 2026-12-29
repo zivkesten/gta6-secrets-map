@@ -246,6 +246,22 @@ window.SRC = {
   "gtatown": [
  "GTA Town (Circles of Hell)",
  "https://gtatown.com/track/side-missions/circles-of-hell"
+],
+  "g6zoom": [
+ "GTA6Zoom (Mill Station)",
+ "https://www.gta6zoom.com/en/guides/gta-6-mill-station-radar-base-experimental-drug-max-health/"
+],
+  "vulkk": [
+ "VULKK (Mill Station robbery)",
+ "https://vulkk.com/2026/12/19/how-to-rob-mill-station-radar-base-and-get-a-maximum-health-upgrade-in-gta-6/"
+],
+  "htrmill": [
+ "Hold To Reset (Mill Station)",
+ "https://holdtoreset.com/how-to-find-the-mill-station-radar-base-and-get-the-experimental-drug-in-gta-6/"
+],
+  "gtalabmill": [
+ "GTALAB (Hostile Super400)",
+ "https://www.gtalab.gg/en/guides/hostile-super400-mill-station-radar-base"
 ]
 };
 
@@ -1905,6 +1921,51 @@ window.PLACES = [
  "src": [
   "gtatown",
   "vcmw"
+ ]
+},
+{
+ "id": "millstation",
+ "name": "Mill Station Radar Base (drug lab)",
+ "he": "בסיס המכ\"ם Mill Station (מעבדת הסמים)",
+ "region": "Grassrivers, Mariana County (מצפון ל-Watson Bay)",
+ "cats": [
+  "weapon",
+  "money",
+  "secret"
+ ],
+ "ch": 1,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  357.4,
+  591.6
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "התרופה הניסיונית ליד כיסא הטיפולים: העלאת מקסימום בריאות קבועה, לכל דמות בנפרד",
+  "Hostile Super400, שוטגן ייחודי עם כוונת, בארגז נשק על המדף בחדר האחסון",
+  "משגר רימונים בתא הקטן על הגג",
+  "כספת במשרד שנפתחת בלי קוד, וכ-$5,000 בסך הכול עם הכסף הפזור (לפי VULKK)",
+  "גלולות על שולחנות המעבדה שנמכרות תמורת כסף"
+ ],
+ "steps": [
+  "נוסעים ל-Grassrivers, צפונית ל-Watson Bay. הבסיס נראה כמו תחנת מכ\"ם חרבה, ובפנים מעבדת סמים מאובטחת. אין משימה שמובילה לשם: זו Robbery Opportunity, שלפי Hold To Reset פתוחה מפרק 1.",
+  "מתקרבים מהצפון, מטפסים על המכל שליד עמדת השמירה ההרוסה, חוצים את הגג שלה וקופצים לצד השני. השומרים עם אפודי מגן, אז עדיף נשק מושתק כדי לא להביא משטרה.",
+  "בפנים מחפשים את הבאגי השחור ומטפסים בסולם שמאחוריו לגג הבניין הראשי. על הגג צוהר פתוח, ויורדים דרכו לחדר האחסון.",
+  "בחדר האחסון, על המדף: ארגז נשק עם ה-Hostile Super400, גרסה ייחודית עם כוונת של השוטגן Girardi Super400.",
+  "דרך הדלתות הכפולות שליד המדף וימינה למשרד. שם כספת בינונית בלי קוד — Break Open — ובתוכה כסף, ועוד כסף פזור בחדרים.",
+  "יוצאים מהמשרד בדלת השנייה ומחפשים את חדר הפינה עם כיסא המטופל. על השולחן לידו התרופה הניסיונית. לוקחים ומפעילים: מקסימום הבריאות עולה לתמיד לדמות שלוקחת, אז ג'ייסון ולוצ'יה צריכים לקחת אותה בנפרד.",
+  "לפני שיוצאים חוזרים לגג ובודקים את התא הקטן — שם משגר רימונים. בדרך אוספים גלולות משולחנות המעבדה, והן נמכרות תמורת כסף.",
+  "יוצאים בשקט: אם התגלתם, קופצים מעל גדר או חומה ומתרחקים לפני שהמשטרה מגיעה."
+ ],
+ "needs": "פתוח מפרק 1 לפי Hold To Reset, ואין משימה. כדאי אפוד, תחמושת וכלי נשק מושתק.",
+ "notes": "ארבעה מדריכים כתובים מתארים את אותו מהלך: GTA6Zoom, VULKK, Hold To Reset ו-GTALAB. הכסף: VULKK מדווח כ-$5,000 בכספת ובחדרים, והריל שמסתובב עם '$20,000' מוגזם. לגלולות אין מקור שקובע מחיר, רק שהן נמכרות תמורת כסף. לפי Hold To Reset השוד נחשב גם לפעולה אחת לכיוון טרופי Pest Control.",
+ "src": [
+  "g6zoom",
+  "vulkk",
+  "htrmill",
+  "gtalabmill"
  ]
 }
 ];
