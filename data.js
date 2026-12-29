@@ -278,6 +278,18 @@ window.SRC = {
   "scopegrass": [
  "GTA Scoop (In the Tall Grass)",
  "https://gtascoop.com/guides/gta-6-in-the-tall-grass-easter-egg/"
+],
+  "viceit": [
+ "Vice (Pennywise IT)",
+ "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/"
+],
+  "comicbook": [
+ "ComicBook (Pennywise)",
+ "https://comicbook.com/gaming/feature/gta-6-has-a-terrifying-pennywise-easter-egg-heres-how-to-find-it/"
+],
+  "leondaily": [
+ "Leonida Daily (34 easter eggs)",
+ "https://leonidadaily.com/guides/gta-6-easter-eggs/"
 ]
 };
 
@@ -2021,6 +2033,44 @@ window.PLACES = [
   "noobgrass",
   "keengrass",
   "scopegrass"
+ ]
+},
+{
+ "id": "pennywise",
+ "name": "Pennywise in the Haymarket lift",
+ "he": "פניווייז במעלית של Haymarket",
+ "region": "Haymarket Building, West Ocean Beach, Vice Beach",
+ "cats": [
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  551.0,
+  494.2
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "כרטיס הופעה ScaredShit! שנשאר על הרצפה ליד המעלית, שאפשר להמיר לזוג תחתונים בחינם",
+  "אין נשק ואין כסף: הפרס הוא הבדיחה עצמה"
+ ],
+ "steps": [
+  "נוסעים ל-West Ocean Beach בוייס ביץ', לבניין Haymarket. זה בניין משרדים גדול, ובשעות האלה הוא פתוח, אז לא צריך לפרוץ.",
+  "מגיעים בין 22:00 ל-2:00 בלילה (מדריכים חלוקים אם זה נמשך עד 3:00). מחוץ לחלון הזה האירוע לא קורה.",
+  "נכנסים בכניסה הראשית ללובי ופונים למעליות. הסימן שהאירוע פעיל: מעלית אחת מושבתת עם שלט Out of Order ובלון אדום לידה.",
+  "לוחצים על הכפתור של המעלית שלידה. היא נפתחת מלאה בלונים צבעוניים, עם מוזיקת קרנבל.",
+  "נכנסים ולוחצים על הכפתור של הגג או של כל קומה. הדלתות נסגרות, האורות כבים, ובין ההבהובים עומד מולך ליצן עם פנים לבנות, שיער אדום ודם על הפנים, עם מצ'טה.",
+  "האורות כבים שוב, הליצן נעלם וכל הבלונים מתפוצצים. המעלית ממשיכה לקומה שבחרתם.",
+  "על הרצפה מחוץ למעלית נשאר כרטיס ההופעה ScaredShit!. מרימים אותו, ואפשר להמיר אותו לזוג תחתונים בחינם."
+ ],
+ "needs": "בין 22:00 ל-2:00 בלילה. אין דרישת פרק, והבניין פתוח אז לא צריך לפרוץ.",
+ "notes": "שלושה מדריכים כתובים מתארים את אותו אירוע: Vice, ComicBook ו-Leonida Daily. הם חלוקים על סוף חלון הזמן (2:00 או 3:00, ויש דיווחים בודדים על 4:00). הפרס הוא בדיחה, לא נשק ולא כסף. זה לא האירוע של המלון הרדוף Marbelle, שגם הוא נמצא בקרוסטאון הסמוכה.",
+ "src": [
+  "viceit",
+  "comicbook",
+  "leondaily"
  ]
 }
 ];
