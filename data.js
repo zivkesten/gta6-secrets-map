@@ -310,6 +310,14 @@ window.SRC = {
   "game8penta": [
  "Game8 (Sacrificial Ritual)",
  "https://game8.co/games/GTA-6/archives/639189"
+],
+  "vicekeys": [
+ "Vice Keys (Interdimensional Youga)",
+ "https://getvicekeys.com/guides/gta-6-interdimensional-youga-floating-van"
+],
+  "tricknfix": [
+ "TricknFix (floating van)",
+ "https://tricknfix.com/articles/gta-6-floating-van-where-to-see-the-interdimensional-youga-and-what-the-phone-video-reveals/"
 ]
 };
 
@@ -2205,6 +2213,45 @@ window.PLACES = [
   "vgcpenta",
   "game8penta",
   "wikidb"
+ ]
+},
+{
+ "id": "youga",
+ "name": "Interdimensional Youga (floating van)",
+ "he": "הוואן הצף (Interdimensional Youga)",
+ "region": "Mount Kalaga National Park, southwest Lummox County (ליד Manifest Canyon)",
+ "cats": [
+  "vehicle",
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  364.7,
+  327.0
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Bravado Interdimensional Youga, הוואן הכתום עם ציור הסוס הסגול, נכנס למוסך שלכם",
+  "נפתחת לרכישה עטיפה חדשה ב-Vice Vinyl (Psychedelia לפי אחד התיעודים)",
+  "הקלטה בטלפון ליד הדלתות האחוריות: איש בכובע גרב סגול, בקבוק שמתרומם מאחורי הכתף, והבזק אור"
+ ],
+ "steps": [
+  "נוסעים לפארק הלאומי Mount Kalaga, בגבעות דרום-מערב מחוז לומקס ליד הגבול עם מחוז קלי: דרום-מזרחית לגרייסון, בעיקול של הכביש המהיר ליד Manifest Canyon ומתחת לכתובית Mount Kalaga National Park במפה.",
+  "מחפשים שביל מסומן שמטפס בין פרחים צהובים לסלע בהיר, ובקצהו מחנה קטן עם סוכך אדום ומספרה צהובה-אדומה.",
+  "מתקרבים ברגל, לא ברכב. כשמתקרבים מספיק יש הבזק על המסך, והרכב הכתום מפסיק לרחף ומתייצב על הגלגלים.",
+  "מסתכלים על הקרקע ליד הדלתות האחוריות: שם מונח טלפון. מפעילים את הכפתור שלידו ומנגנים את ההקלטה.",
+  "בהקלטה איש בכובע גרב סגול מצלם את עצמו, בקבוק מאחורי הכתף מתרומם באוויר, ואז יש הבזק אור. אם אין קול, ייתכן שמצב סטרימר השתיק את הקליפ.",
+  "מקיפים את הוואן מהצד השמאלי ונכנסים מהדלת של הנהג. הרכב מזוהה כ-Bravado Interdimensional Youga ואפשר לנסוע איתו.",
+  "בודקים את ההודעה על עטיפה חדשה ל-Vice Vinyl. לפני שמחליפים חלקים מקוריים כדאי להסתכל בתצוגה המקדימה, כי אפשר לאבד חלקים ייחודיים."
+ ],
+ "needs": "אין דרישת פרק או דמות לפי המקורות ואין שעה קבועה. מגיעים ברגל.",
+ "notes": "שני מדריכים כתובים מתארים את האירוע: Vice Keys ו-TricknFix, שמצטט גם תיעוד מ-28.12. מה שמאומת: השם, ההבזק, הטלפון והעטיפה. מה שלא: שהחייזרים חטפו אותו, זו פרשנות של שחקנים ולא משהו שהמשחק מאשר. זה לא הוואן של המדיומת בגרייסון (Third Eye Youga) למרות השם הדומה.",
+ "src": [
+  "vicekeys",
+  "tricknfix"
  ]
 }
 ];
