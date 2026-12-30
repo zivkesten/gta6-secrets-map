@@ -327,7 +327,15 @@ window.SRC = {
  "SixShore (permanent stat boosts)",
  "https://sixshore.com/gta-6/guides/stat-boosts/"
 ],
-  "vcufo": ["vicecitymapguide (UFO & alien dreams)", "https://vicecitymapguide.com/guides/gta-6-ufo-alien-dreams-walkthrough-dream-code-bunker/"]
+  "vcufo": ["vicecitymapguide (UFO & alien dreams)", "https://vicecitymapguide.com/guides/gta-6-ufo-alien-dreams-walkthrough-dream-code-bunker/"],
+  "gamingbible": [
+ "GamingBible (FLX PWRD Blista)",
+ "https://www.gamingbible.com/news/gta-6-delorean-back-to-the-future-easter-egg-location-248267-20261215"
+],
+  "gta6smashbttf": [
+ "GTA6Smash (FLX PWRD Blista)",
+ "https://gta6smash.com/news/gta-6-back-to-the-future-delorean-flx-pwrd-blista-location/"
+]
 };
 
 window.AREAS = [{"n":"Vice City","x":483.5,"y":507.5,"c":1124},{"n":"Vice Beach","x":565.8,"y":476.2,"c":409},{"n":"Port Gellhorn","x":312.2,"y":393.9,"c":314},{"n":"Key Lento","x":435.1,"y":693.2,"c":235},{"n":"Hamlet","x":430.4,"y":613.8,"c":166},{"n":"Ambrosia","x":425.6,"y":384.9,"c":132},{"n":"Capri","x":303.9,"y":506.5,"c":100},{"n":"Watson Bay","x":361.2,"y":605.8,"c":87},{"n":"Waning Sands","x":506.6,"y":387.1,"c":77},{"n":"Ocean Beach, Vice Beach","x":567.8,"y":484.5,"c":61},{"n":"Gellhorn International Raceway","x":310.8,"y":449.1,"c":61},{"n":"Mariana County","x":383.7,"y":652.5,"c":43},{"n":"Lummox County","x":419.5,"y":294.4,"c":42},{"n":"Kelly County","x":354,"y":401,"c":41},{"n":"Downtown, Vice City","x":492.5,"y":514.6,"c":38},{"n":"Crosstown, Vice City","x":492.4,"y":472.5,"c":31},{"n":"Rockridge, Vice City","x":470.6,"y":487.3,"c":26},{"n":"Gloriana Key","x":530.4,"y":569.7,"c":25},{"n":"Vice-Dale County","x":517.6,"y":465.6,"c":25},{"n":"Leonida","x":418,"y":403,"c":22},{"n":"Southside, Vice City","x":452.7,"y":583.3,"c":19},{"n":"Stockyard, Vice City","x":500,"y":456.5,"c":18},{"n":"Salton, Vice City","x":463.3,"y":516.8,"c":17},{"n":"Allied Crystal, Ambrosia","x":424.5,"y":395.5,"c":17},{"n":"Leonard County","x":489.1,"y":389,"c":16},{"n":"Catalan Key","x":512.3,"y":567.4,"c":15},{"n":"Vice City International Airport","x":436.2,"y":528.8,"c":15},{"n":"Shore Dr, Ocean Beach, Vice Beach","x":572.5,"y":495.3,"c":14},{"n":"Tequesta, Vice City","x":484.9,"y":549.5,"c":14},{"n":"Vice Decor District, Vice City","x":505.5,"y":443.1,"c":12},{"n":"Port Vice City","x":547.7,"y":530.8,"c":11},{"n":"Little Cuba, Vice City","x":474.5,"y":511.9,"c":10},{"n":"SW 4th St, Vice Beach","x":557.9,"y":456.8,"c":10},{"n":"Peregrine Bay","x":463,"y":627.5,"c":9},{"n":"La Perle, Vice City","x":481.9,"y":465.2,"c":9},{"n":"Washington Beach, Vice Beach","x":567.1,"y":442.5,"c":8},{"n":"Belville","x":480,"y":423.4,"c":8},{"n":"Bayside, Vice City","x":499.2,"y":479.7,"c":8},{"n":"Prison, Hamlet","x":427.1,"y":600.5,"c":8},{"n":"Rialto Islands","x":516.1,"y":474.2,"c":7},{"n":"Catalan Blvd, Downtown, Vice City","x":497.2,"y":517,"c":7},{"n":"Calderone Ave, Southside, Vice City","x":454.7,"y":570.1,"c":7},{"n":"El Joven Blvd, Southside, Vice City","x":460,"y":577.4,"c":7},{"n":"Tequesta Retreat, Vice City","x":504.1,"y":546,"c":6},{"n":"Route 1, Key Lento","x":416.4,"y":716.8,"c":6},{"n":"Millport","x":479.2,"y":309.2,"c":6},{"n":"Shoreline, Vice City","x":508.4,"y":510,"c":4},{"n":"Balsero, Vice City","x":447.5,"y":489.6,"c":4},{"n":"Decor District, Vice City","x":502.8,"y":442.1,"c":4}];
@@ -2376,6 +2384,42 @@ window.PLACES = [
  "src": [
   "atlasstats",
   "sixshore"
+ ]
+},
+{
+ "id": "bttf",
+ "name": "Back to the Future Blista (FLX PWRD)",
+ "he": "הבליסטה של \"בחזרה לעתיד\" (FLX PWRD)",
+ "region": "North end of Waning Sands, Leonard County",
+ "cats": [
+  "vehicle"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "area",
+ "pos": [
+  526.0,
+  374.5
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Dinka '85 Blista כסופה עם לוחית FLX PWRD, מחווה למקבל השטף מהסרט",
+  "רישום ב-Pay 'n' Spray בוויינינג סנדס עולה $2,750, אבל הוא מחליף את הלוחית ואת FLX PWRD מאבדים"
+ ],
+ "steps": [
+  "נוסעים לקצה הצפוני של וויינינג סנדס בחוף המזרחי, לשורת הבתים הצמודים לחוף. הבית המבוקש ממזרח לכביש החוף, ממש דרומית לשבילים המתעקלים שבקצה הרצועה.",
+  "עוברים בשער הברזל וממשיכים למזרקה. הבליסטה חונה משמאל, ליד המוסכים שליד דלת הכניסה.",
+  "אם היא לא שם, נוסעים משם וחוזרים: היא לא מופיעה בכל ביקור.",
+  "פותחים עם Slim Jim בשקט ומניעים בקיצור חשמל. בלי Slim Jim נשבר חלון, ואפשר לתקן ב-Pay 'n' Spray, בתחנת דלק או דרך Scooter Bros.",
+  "נוסעים ל-Pay 'n' Spray בוויינינג סנדס ורושמים את הרכב ב-$2,750. שווי המכירה שלו רק $825.",
+  "אם רוצים לשמור על מראה הפלדה של הסרט, עוברים ב-Vice Auto Customs ומבצעים צביעה מחדש בגוון Frost – Satin Metallic."
+ ],
+ "needs": "free roam, בלי דרישת פרק. אין אזעקה ואין גשש.",
+ "notes": "שני מדריכים כתובים מתארים את אותו מקום: GamingBible ו-GTA6Smash. הרישום מחליף את הלוחית, אז מי שרוצה לשמור את FLX PWRD משאיר את הרכב לא רשום או מצלם קודם. מדריך אחד ממקם את הרכב בבית בפלמינגו פארק, ו-GTA6Smash מאמת את וויינינג סנדס מול הקלטה, ולכן הסימון כאן ברמת אזור. הסרטון של הדלוריאן עם הקוד 1985 במכונה בפורט גלהורן הוא מזויף, ולא נוסף למפה.",
+ "src": [
+  "gamingbible",
+  "gta6smashbttf"
  ]
 }
 ];
