@@ -326,7 +326,8 @@ window.SRC = {
   "sixshore": [
  "SixShore (permanent stat boosts)",
  "https://sixshore.com/gta-6/guides/stat-boosts/"
-]
+],
+  "vcufo": ["vicecitymapguide (UFO & alien dreams)", "https://vicecitymapguide.com/guides/gta-6-ufo-alien-dreams-walkthrough-dream-code-bunker/"]
 };
 
 window.AREAS = [{"n":"Vice City","x":483.5,"y":507.5,"c":1124},{"n":"Vice Beach","x":565.8,"y":476.2,"c":409},{"n":"Port Gellhorn","x":312.2,"y":393.9,"c":314},{"n":"Key Lento","x":435.1,"y":693.2,"c":235},{"n":"Hamlet","x":430.4,"y":613.8,"c":166},{"n":"Ambrosia","x":425.6,"y":384.9,"c":132},{"n":"Capri","x":303.9,"y":506.5,"c":100},{"n":"Watson Bay","x":361.2,"y":605.8,"c":87},{"n":"Waning Sands","x":506.6,"y":387.1,"c":77},{"n":"Ocean Beach, Vice Beach","x":567.8,"y":484.5,"c":61},{"n":"Gellhorn International Raceway","x":310.8,"y":449.1,"c":61},{"n":"Mariana County","x":383.7,"y":652.5,"c":43},{"n":"Lummox County","x":419.5,"y":294.4,"c":42},{"n":"Kelly County","x":354,"y":401,"c":41},{"n":"Downtown, Vice City","x":492.5,"y":514.6,"c":38},{"n":"Crosstown, Vice City","x":492.4,"y":472.5,"c":31},{"n":"Rockridge, Vice City","x":470.6,"y":487.3,"c":26},{"n":"Gloriana Key","x":530.4,"y":569.7,"c":25},{"n":"Vice-Dale County","x":517.6,"y":465.6,"c":25},{"n":"Leonida","x":418,"y":403,"c":22},{"n":"Southside, Vice City","x":452.7,"y":583.3,"c":19},{"n":"Stockyard, Vice City","x":500,"y":456.5,"c":18},{"n":"Salton, Vice City","x":463.3,"y":516.8,"c":17},{"n":"Allied Crystal, Ambrosia","x":424.5,"y":395.5,"c":17},{"n":"Leonard County","x":489.1,"y":389,"c":16},{"n":"Catalan Key","x":512.3,"y":567.4,"c":15},{"n":"Vice City International Airport","x":436.2,"y":528.8,"c":15},{"n":"Shore Dr, Ocean Beach, Vice Beach","x":572.5,"y":495.3,"c":14},{"n":"Tequesta, Vice City","x":484.9,"y":549.5,"c":14},{"n":"Vice Decor District, Vice City","x":505.5,"y":443.1,"c":12},{"n":"Port Vice City","x":547.7,"y":530.8,"c":11},{"n":"Little Cuba, Vice City","x":474.5,"y":511.9,"c":10},{"n":"SW 4th St, Vice Beach","x":557.9,"y":456.8,"c":10},{"n":"Peregrine Bay","x":463,"y":627.5,"c":9},{"n":"La Perle, Vice City","x":481.9,"y":465.2,"c":9},{"n":"Washington Beach, Vice Beach","x":567.1,"y":442.5,"c":8},{"n":"Belville","x":480,"y":423.4,"c":8},{"n":"Bayside, Vice City","x":499.2,"y":479.7,"c":8},{"n":"Prison, Hamlet","x":427.1,"y":600.5,"c":8},{"n":"Rialto Islands","x":516.1,"y":474.2,"c":7},{"n":"Catalan Blvd, Downtown, Vice City","x":497.2,"y":517,"c":7},{"n":"Calderone Ave, Southside, Vice City","x":454.7,"y":570.1,"c":7},{"n":"El Joven Blvd, Southside, Vice City","x":460,"y":577.4,"c":7},{"n":"Tequesta Retreat, Vice City","x":504.1,"y":546,"c":6},{"n":"Route 1, Key Lento","x":416.4,"y":716.8,"c":6},{"n":"Millport","x":479.2,"y":309.2,"c":6},{"n":"Shoreline, Vice City","x":508.4,"y":510,"c":4},{"n":"Balsero, Vice City","x":447.5,"y":489.6,"c":4},{"n":"Decor District, Vice City","x":502.8,"y":442.1,"c":4}];
@@ -1117,33 +1118,42 @@ window.PLACES = [
   "prec": "exact"
  },
  {
-  "id": "alien",
-  "name": "Alien lab, South Point Airfield",
-  "he": "מעבדת החייזרים",
-  "region": "South Point Airfield, Hamlet",
-  "cats": [
-   "secret"
-  ],
-  "ch": 2,
-  "conf": "single",
-  "pos": [
-   429.2,
-   641.7
-  ],
-  "reward": [
-   "שחרור החייזר (תעלומת ה-UFO)"
-  ],
-  "steps": [
-   "אחרי חטיפת ה-UFO: מטפסים על הגדר משמאל, סולם וצוהר בגג בניין מגדל הרדיו.",
-   "מקישים את הקוד מהחלום (בדרך כלל 2134) ויורדים במעלית."
-  ],
-  "needs": "קודם החטיפה: בלילה בכביש עפר ממזרח ל-Port Gellhorn ליד Starlet Motel, אחרי פרק 1 לפי מדריך אחד.",
-  "src": [
-   "loot",
-   "cmap"
-  ],
-  "prec": "area"
- },
+ "id": "alien",
+ "name": "Alien lab, South Point Airfield",
+ "he": "מעבדת החייזרים (החלום והבונקר)",
+ "region": "South Point Airfield, Hamlet",
+ "cats": [
+  "secret"
+ ],
+ "ch": 2,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  429.2,
+  641.7
+ ],
+ "reward": [
+  "שלושה שדרוגים קבועים בבת אחת: מקסימום בריאות, סטמינה ופוקוס",
+  "טרופי The Truth Is Out There, שנפתח כבר בשלב החטיפה"
+ ],
+ "steps": [
+  "קודם צריך להיחטף: מפרק 2, לבד, אחרי 2:00 בלילה, בכבישי העפר ליד Starlet Motel במחוז קלי. מחפשים מכונית נטושה עם אורות מהבהבים ודלתות פתוחות. היא לא מופיעה כל לילה.",
+  "עוקבים אחרי האור עד לאישה מרחפת בקרן, מציעים להביא את האוטו שלה, ונחטפים. שם נפתח הטרופי The Truth Is Out There.",
+  "ישנים עם אותה דמות כדי לקבל את החלום. הוא לא תמיד מגיע בלילה הראשון, אז ממשיכים לשחק וישנים שוב.",
+  "בחלום, מעל הקודן יש קבוצות של פסים. סופרים את הפסים בכל קבוצה משמאל לימין וזה הקוד בן ארבע הספרות: שני פסים זה 2, ארבעה זה 4. הקוד משתנה בין משחקים, ודווחו 2431, 3142 ו-2341, ובכל הקודים עד כה כל ספרה מ-1 עד 4 מופיעה פעם אחת. רושמים אותו.",
+  "בחלום פותרים גם את לוח האורות ומעבירים את החלב מהדלת השמאלית למכונה שמאחורי הדלת הימנית.",
+  "במציאות נוסעים לבונקר מדרום להמלט: מטפסים על הגדר משמאל, סולם וצוהר בגג בניין מגדל הרדיו, ומקישים בקודן את הקוד מהחלום שלכם.",
+  "יורדים במעלית וחוזרים על אותו פאזל של לוח וחלב כמו בחלום.",
+  "בסוף מוציאים את החייזר החוצה. ה-UFO חוטף אותו בחזרה ומחסל את הכוחות שמגיעים, ואתם נשארים עם שלושת השדרוגים."
+ ],
+ "needs": "פרק 2 ומעלה, לבד, אחרי 2:00 בלילה (יש שממקדים 2:00-6:00). בלי הקוד מהחלום שלכם אי אפשר לפתוח את הקודן בבונקר.",
+ "notes": "הקוד אינו קבוע: הוא נקבע לפי הפסים שמעל הקודן בכל משחק, ודווחו 2431, 3142 ו-2341. הגרסה הקודמת של הכרטיס כתבה 2134, וזה לא נכון. שלושה מדריכים לפחות מתארים את אותו מהלך: VGC, Game8 ו-vicecitymapguide (שמוסיף את Beebom ו-GAMES.GG).",
+ "src": [
+  "vcufo",
+  "loot",
+  "cmap"
+ ]
+},
  {
   "id": "ufo",
   "name": "UFO road",
