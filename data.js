@@ -332,6 +332,14 @@ window.SRC = {
  "GamingBible (FLX PWRD Blista)",
  "https://www.gamingbible.com/news/gta-6-delorean-back-to-the-future-easter-egg-location-248267-20261215"
 ],
+  "gtaculturesos": [
+ "GTA Culture (SOS Island)",
+ "https://gtaculture.com/guides/gta-6-sos-island"
+],
+  "vcdbsos": [
+ "ViceCityDB (SOS / Send Beer island)",
+ "https://vicecitydb.org/secrets/sos-send-beer-island"
+],
   "ptoolsbelp": [
  "GTA 6 Player Tools (Belpoint Island)",
  "https://gta6playertools.com/locations/belpoint-island"
@@ -2615,6 +2623,77 @@ window.PLACES = [
   "gtascoopbelp",
   "gtapb",
   "heistatlas"
+ ]
+},
+{
+ "id": "sosisland",
+ "name": "SOS / #SEND BEER islet (unsolved)",
+ "he": "אי ה-SOS וה-#SEND BEER",
+ "region": "Western Leonida Bay, west of Watson Bay, Mariana County (דרומית ל-Bobcat Key)",
+ "cats": [
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  284.9375,
+  634.75
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "טלפון על החוף ליד האותיות, עם סרטון של זוג שמדבר למצלמה והקליפ נקטע",
+  "שני שברי מטאוריט על האי, בכרטיס נפרד במפה",
+  "החידה לא פתורה: אין משימה ממשיכה ואין פרס ידוע"
+ ],
+ "steps": [
+  "מגיעים בסירה מרציפי Watson Bay ופונים מערבה אל תוך מפרץ ליאונידה. האי הוא כתם היבשה היחיד שמצויר שם במפה הרשמית.",
+  "מזהים אותו לפי חוף נמוך וכמה דקלי נוף, ונוחתים על החול.",
+  "על החול כתוב SOS בעזרת אצות, ענפים, כוסות פלסטיק וקונוס תנועה, וסמוך לו #SEND BEER מאותיות של פחיות ובקבוקי בירה.",
+  "ליד האות הראשונה שוכב טלפון. מרימים אותו ובוחרים View Media.",
+  "בסרטון זוג מצלם עדכון לעוקבים על כך שהאי שלהם לבד, האישה מסתכלת מעבר למצלמה, והקליפ נקטע. הסרטון לא מראה מה קרה להם.",
+  "נכון ל-22.12.2026 אין משימה ממשיכה, אין הסבר ואין פרס, וגם רוקסטאר לא הגיבה. משאירים את זה פתוח."
+ ],
+ "needs": "free roam, בלי דרישת פרק או שעה. סירה מ-Watson Bay; לא צריך ציוד צלילה.",
+ "notes": "שני מקורות כתובים מתארים את האי ומסכימים על מה שיש בו: SOS ו-#SEND BEER על החוף וטלפון עם סרטון שנקטע (GTA Culture ו-ViceCityDB). GTA Culture מוסיף שהחידה לא פתורה נכון ל-22.12.2026, ששום עדכון עד 8.12 לא הזכיר אותה, ושהקשר לסיפור כלב הג'ט סקי הוא ניחוש של שחקנים ולא משהו שאומת. ViceCityDB ממקם אותה בערך 'מערבית לגראסריברס'; הנקודה במאגר (דרומית ל-Bobcat Key, צפונית ל-Mile Zero, מערבית ל-Watson Bay) מתאימה לתיאור המפורט יותר. יש דיווח על כמה מזומנים על האי, ולא הצלחתי לאמת אותו.",
+ "src": [
+  "gtaculturesos",
+  "vcdbsos"
+ ]
+},
+{
+ "id": "sosmeteorites",
+ "name": "Two meteorite fragments (SOS islet)",
+ "he": "שני שברי מטאוריט על אי ה-SOS",
+ "region": "SOS islet, western Leonida Bay (מערבית ל-Watson Bay)",
+ "cats": [
+  "money"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  285.0,
+  634.25
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "שני שברי מטאוריט לאוסף של קנטון, אפשר למכור לו או לחנות משכון",
+  "האחד בתוך ה-O של אותיות ה-SOS, והשני מאחורי שלט ה-#SEND BEER"
+ ],
+ "steps": [
+  "נוחתים על אי ה-SOS במפרץ ליאונידה, בסירה מ-Watson Bay.",
+  "הולכים לאותיות ה-SOS שעל החול. השבר הראשון יושב בתוך ה-O.",
+  "השבר השני מאחורי שלט ה-#SEND BEER, שגם הוא עשוי פחיות ובקבוקים.",
+  "מרימים את שניהם. כמו כל מטאוריט, קנטון שולח הודעה אחרי האיסוף."
+ ],
+ "needs": "free roam, בלי דרישת פרק או שעה.",
+ "notes": "שני מקורות מזכירים שני שברים על האי (GTA Culture ו-ViceCityDB), ובמאגר המפה יש שתי נקודות נפרדות שמתארות בדיוק את אותם שני מקומות: 'בתוך ה-O של שלט ה-SOS' ו'מאחורי שלט ה-#SEND BEER'. GTA Culture לעומת זאת מסמן את זה כלא מאומת: הדיווח הגיע ממקור אחד והם לא ראו את השברים בצילומים שלהם. לכן הכרטיס מסומן 'כמה מקורות מסכימים', אבל האימות כאן חלש יותר משאר הכרטיסים במפה.",
+ "src": [
+  "gtaculturesos",
+  "vcdbsos"
  ]
 }
 ]
