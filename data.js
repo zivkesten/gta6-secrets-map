@@ -318,6 +318,14 @@ window.SRC = {
   "tricknfix": [
  "TricknFix (floating van)",
  "https://tricknfix.com/articles/gta-6-floating-van-where-to-see-the-interdimensional-youga-and-what-the-phone-video-reveals/"
+],
+  "atlasstats": [
+ "Atlas of Vice (stats and permanent boosts)",
+ "https://atlasofvice.com/guides/fitness-strength-cardio-focus"
+],
+  "sixshore": [
+ "SixShore (permanent stat boosts)",
+ "https://sixshore.com/gta-6/guides/stat-boosts/"
 ]
 };
 
@@ -2252,6 +2260,112 @@ window.PLACES = [
  "src": [
   "vicekeys",
   "tricknfix"
+ ]
+},
+{
+ "id": "mushroom",
+ "name": "Mushroom Trip (stamina course)",
+ "he": "טריפ הפטריות (קורס מכשולים לסטמינה)",
+ "region": "Camp on the south-east shore of Lake Tallaloko, north of Millport",
+ "cats": [
+  "secret"
+ ],
+ "ch": 1,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  468.4,
+  291.5
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "העלאת סטמינה קבועה לדמות שאוכלת (Cardio)",
+  "קעקוע Mind Maze Left Leg Award"
+ ],
+ "steps": [
+  "נוסעים לגדה הדרום-מזרחית של אגם Tallaloko, צפונית למילפורט. במחנה מחפשים את המכולה הפתוחה היחידה: מדריכים מתארים אותה כתומה או צהובה, אז הולכים לפי זו שפתוחה.",
+  "בפנים יש קרטון ביצים עם פטריות. אוכלים.",
+  "מתחיל טריפ, העולם משתנה ואתם בקורס מכשולים הזייתי. רק לאכול לא מסיים את הפעילות.",
+  "בקצה המבוי הסתום הראשון מושכים ידית, וממשיכים דרך חדר הבולים התלויים ומסדרונות המכולות.",
+  "בוחרים במסדרון האדום, מטפסים על המכולות ועל החפצים הצפים, וקופצים לכיוון שלט היציאה.",
+  "בסוף שוחים במנהרה מוצפת, שם יש חמצן בלי הגבלה, ויוצאים.",
+  "בסיום הסטמינה עולה לצמיתות, ונוסף הקעקוע Mind Maze Left Leg Award."
+ ],
+ "needs": "פרק 1 בלי התקדמות בסיפור, לפי SixShore.",
+ "notes": "שני מדריכים כתובים מתארים את אותו מקום ואותו מהלך: Atlas of Vice ו-SixShore (שמצטט את GTABase, PowerPyx ו-games.gg). במאגר המפה יש גם נקודת Mushroom Trip שנייה באזור גראסריברס, אבל שני המדריכים ממקמים את הקורס שעולה סטמינה דווקא באגם Tallaloko, ולכן הסימון כאן הוא זה.",
+ "src": [
+  "atlasstats",
+  "sixshore"
+ ]
+},
+{
+ "id": "rodgers",
+ "name": "Rodgers Ranch & Shooting Range (Focus)",
+ "he": "מטווח Rodgers Ranch (פוקוס)",
+ "region": "North-east Port Gellhorn, Kelly County",
+ "cats": [
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  325.6,
+  369.8
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "כל אתגר ירי שמריצים מעלה פוקוס, ולפי GTABase מדליית זהב בכל מטווח נותנת עלייה קבועה",
+  "12 אתגרים בין שני המטווחים, Rodgers ו-Griffin"
+ ],
+ "steps": [
+  "נוסעים למטווח Rodgers Ranch, בצד הצפון-מזרחי של פורט גלהורן.",
+  "קונים מהפקיד ויתור (waiver pass) לפני שאפשר לירות.",
+  "בוחרים אתגר. יש כמה מסלולים: Alien, Market, Cops and Robbers, Zombie, Hunting ו-Saloon.",
+  "מריצים את המסלול עד הסוף. כל אתגר מעלה פוקוס, ולפי מקור אחד זה קורה גם אם יוצאים באמצע.",
+  "לפי GTABase מדליית זהב בכל מטווח נותנת עלייה קבועה בפוקוס, פעם אחת לכל מטווח. המטווח השני הוא Griffin במרכז וייס סיטי."
+ ],
+ "needs": "ויתור מהפקיד. אין דרישת פרק במקורות.",
+ "notes": "המדריכים חלוקים אם העלייה מהמטווחים קבועה או נחשבת אימון רגיל: Atlas of Vice כותב שחלק מהמקורות סופרים אותה כקבועה ואחרים לא, ו-SixShore מצטט את GTABase שמונה מדליית זהב בכל מטווח כעלייה קבועה. פוקוס בכל מקרה לא יורד, אז כל עלייה נשארת.",
+ "src": [
+  "atlasstats",
+  "sixshore"
+ ]
+},
+{
+ "id": "griffinrange",
+ "name": "Griffin Shooting Range (Focus)",
+ "he": "מטווח Griffin (פוקוס)",
+ "region": "Griffin, Vice City",
+ "cats": [
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  439.6,
+  473.0
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "אתגרי הירי כאן מעלים פוקוס, ומדליית זהב נותנת עלייה קבועה לפי GTABase",
+  "זה המטווח השני מתוך השניים עם 12 האתגרים, יחד עם Rodgers Ranch"
+ ],
+ "steps": [
+  "נוסעים למטווח Griffin במרכז וייס סיטי.",
+  "בוחרים אתגר מהרשימה: Villa, Compound, Maze, Loop, Hook, 3-Point, Free Fire ועוד.",
+  "מריצים את המסלול עד הסוף, ואוספים מדלייה.",
+  "חוזרים על אתגרים קצרים בזה אחר זה, כי כל אחד מעלה פוקוס."
+ ],
+ "needs": "אין דרישת פרק במקורות.",
+ "notes": "זה לא הכרטיס של בונקר ה-RV ליד Griffin, שיש לו כרטיס נפרד במפה. העלייה בפוקוס מהמטווחים שנויה במחלוקת בין המדריכים (קבועה או אימון), ופוקוס בכל מקרה לא יורד.",
+ "src": [
+  "atlasstats",
+  "sixshore"
  ]
 }
 ];
