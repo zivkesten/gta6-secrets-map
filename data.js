@@ -332,6 +332,26 @@ window.SRC = {
  "GamingBible (FLX PWRD Blista)",
  "https://www.gamingbible.com/news/gta-6-delorean-back-to-the-future-easter-egg-location-248267-20261215"
 ],
+  "vgceg": [
+ "VGC (Evergreen Cabin)",
+ "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
+],
+  "ggseg": [
+ "games.gg (Evergreen Cabin)",
+ "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-lake-tallaloko-locked-cabin-location-how-to-get-inside/"
+],
+  "houseeg": [
+ "gta6.house (Evergreen Cabin)",
+ "https://gta6.house/library/locations/evergreen-cabin"
+],
+  "lifeeg": [
+ "GTA6 Life (Four Horsemen)",
+ "https://gta6-life.com/en/guides/gta-6-four-horsemen-tallaloko/"
+],
+  "gceg": [
+ "GTA Culture (Evergreen Cabin)",
+ "https://gtaculture.com/wiki/evergreen-cabin"
+],
   "gtaculturesos": [
  "GTA Culture (SOS Island)",
  "https://gtaculture.com/guides/gta-6-sos-island"
@@ -2694,6 +2714,52 @@ window.PLACES = [
  "src": [
   "gtaculturesos",
   "vcdbsos"
+ ]
+},
+{
+ "id": "evergreen",
+ "name": "Evergreen Cabin / Four Horsemen ritual room",
+ "he": "צריף Evergreen וחדר ארבעת הפרשים",
+ "region": "West shore of Lake Tallaloko, Tallaloko Lakeside Resort, Lummox County",
+ "cats": [
+  "weapon",
+  "money",
+  "vehicle",
+  "secret"
+ ],
+ "ch": 2,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  452.875,
+  292.3125
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Tallaloko Knife, נשק קפא\"ם ייחודי שנשאר אצלכם",
+  "קופסת תכשיטים בשווי $67,200 (מדריך אחד כותב 'קצת יותר מ-$62,000')",
+  "קלף אספנות Vice City Club de Fútbol, בארון שליד הטלוויזיה בקומה למטה",
+  "Beast Chino, רכב Retro נדיר שחונה בחניה של הצריף"
+ ],
+ "steps": [
+  "קודם משיגים את שני המיילים ומצלמים אותם עם הטלפון במשחק. המייל של זנדה בורג יושב על לפטופ במתקן BURG שקוע ממערב ל-Mile Zero Air Station, מתחת למצוף צהוב. נכנסים מלמטה, וצריך ציוד צלילה — קנטון בקיי לנטו נותן אחד.",
+  "המייל של מרקוס פילדינג יושב במחשב במשרד האחורי של Poppers Convenience בווטסון ביי, מאחורי דלת Employees Only. פותחים בפריצה, מכבים את האזעקה מיד בכניסה, ומצלמים את המייל עם טבלת הסמלים.",
+  "חשוב לצלם, לא רק לקרוא: מי שקורא וממשיך הלאה עלול לגלות שהקודן לא מקבל את הקוד ולחזור להתחלה.",
+  "נוסעים לגדה המערבית של אגם Tallaloko, לריזורט Tallaloko Lakeside Resort, לצריף העץ עם השלט Evergreen ליד האמפיתיאטרון. בשער המתחם יש שומרים שמזעיקים משטרה, אז מגיעים בלילה או נכנסים מהצד של האגם.",
+  "עולים במדרגות העץ לקומה השנייה, לדלת עם קודן, ומקישים 7304.",
+  "בפנים: מעגל זימון עם נרות, הסכין Tallaloko באמצע המעגל, וקופסת התכשיטים בצד ימין של החדר.",
+  "בדרך למטה לוקחים את הקלף בארון שליד הטלוויזיה, ואת ה-Zombix והאדרנלין בחדר הרחצה.",
+  "לפני שיוצאים: Beast Chino חונה בחניה. אם לא לוקחים אותו באותו ביקור הוא לא חוזר."
+ ],
+ "needs": "פרק 2 ומעלה, ושני המיילים מצולמים. אין דרישת שעה. יש מדריכים שחולקים על שתי הדרישות — ראו את ההערה.",
+ "notes": "חמישה מדריכים כתובים מתארים את אותו צריף ואותו קוד: VGC, games.gg, gta6.house, GTA6 Life ו-GTA Culture. ארבע מחלוקות: (1) פתיחת הקודן — VGC ו-Screen Rant דורשים סוף פרק 2 ושני מיילים, PowerPyx פותח אותו כבר בפרק 2, Game Rant מזכיר רק את שני המיילים, ו-Insider Gaming ו-Polygon רק את המייל של פילדינג. (2) שווי התכשיטים — $67,200 ברוב המדריכים, 'קצת יותר מ-$62,000' ב-GTA Culture; דאנק משלם $19,200 ויאסמני עד $76,800. (3) שומרים — gta6.house כותב שאין שומרים ואין אזעקות בבית עצמו, בעוד VGC ו-GTA Culture מדברים על שומרים בשער המתחם. (4) הכניסה — VGC: הדלת פשוט נפתחת אחרי הדרישות; GTA6 Life: פורצים או שוחים למרפסת האחורית; gta6.house: מסוק על המטווח או כניסה דרך מפל בגדה המערבית. משמעות הסמלים בחדר ושל לוחית 1982 ליד פסל הסוסים עוד לא הוסברה (GTA Culture, 22.12.2026).",
+ "src": [
+  "vgceg",
+  "ggseg",
+  "houseeg",
+  "lifeeg",
+  "gceg"
  ]
 }
 ]
