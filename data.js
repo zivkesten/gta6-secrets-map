@@ -332,6 +332,26 @@ window.SRC = {
  "GamingBible (FLX PWRD Blista)",
  "https://www.gamingbible.com/news/gta-6-delorean-back-to-the-future-easter-egg-location-248267-20261215"
 ],
+  "gcnancy": [
+ "GTA Culture (Nancy cell tower)",
+ "https://gtaculture.com/guides/gta-6-nancy-cell-tower-mystery"
+],
+  "bunkernancy": [
+ "GTA 6 Bunker (Nancy cell tower)",
+ "https://gta6bunker.com/easter-eggs/nancy-chinese-spy-cell-tower/"
+],
+  "smashnancy": [
+ "GTA6Smash (code 7522 / Crawler)",
+ "https://gta6smash.com/news/gta-6-nancy-code-7522-crawler-garage-6156/"
+],
+  "boomimmortal": [
+ "GTA BOOM (Immortal Man)",
+ "https://www.gtaboom.com/gta-6-has-an-unkillable-npc-who-hunts-you-through-a-sniper-scope-here-is-how-to-find-him-c4de"
+],
+  "pbimmortal": [
+ "GTA Playbook (Immortal Man)",
+ "https://gtaplaybook.com/gta6/answers/immortal-man/"
+],
   "vgceg": [
  "VGC (Evergreen Cabin)",
  "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"
@@ -2760,6 +2780,82 @@ window.PLACES = [
   "houseeg",
   "lifeeg",
   "gceg"
+ ]
+},
+{
+ "id": "nancy",
+ "name": "Nancy's Crawler (garage code 6156)",
+ "he": "הקרולר של ננסי (קוד מוסך 6156)",
+ "region": "Nancy's house in Moreau, Lummox County (ממערב למכרה MacAlister)",
+ "cats": [
+  "vehicle",
+  "money"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  370.0,
+  276.7
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Canis Crawler '82 ייחודי, הרכב של ננסי ביוקנן, במוסך של הבית",
+  "שקית עם $10,000 בתא המטען (לפי GameSpot, דרך GTA 6 Bunker)",
+  "קלף אספנות על ראש מגדל התא, בדרך"
+ ],
+ "steps": [
+  "מתחילים במגדל התא שעל ראש מניפסט קניון, צפונית לפורט גלהורן בקלי קאונטי. הדלת של הצריף נעולה.",
+  "דוחפים את הדלת ולא הולכים משם כשהרמקול מורה לכם לעזוב. הטלפון מצלצל ממספר לא ידוע, והמתקשר יודע מי אתם.",
+  "חוזרים כעבור ארבעה עד חמישה ימים במשחק — ישנים או עושים משימות — והצריף פתוח.",
+  "במחשב בפנים קוראים את הקבצים של ננסי: היא ריגלה אחרי ג'ייסון ולוסיה ומכרה את הנתונים. שם גם הקוד למוסך, 6156. בדרך למעלה שווה לקחת את קלף האספנות מראש המגדל.",
+  "נוסעים לבית הירוק על הצוק בלומקס קאונטי, ממערב למכרה MacAlister, למוסך שלידו.",
+  "מקישים 6156 ומוציאים את הקרולר. ננסי שוכבת מתה בפנים ליד הטלפון שלה, ובארון לידה הקוד 7522, שאף אחד לא מצא לו מנעול עד 22.12.2026."
+ ],
+ "needs": "free roam, ג'ייסון או לוסיה. אין דרישת פרק ידועה. צריך להמתין ארבעה עד חמישה ימים במשחק בין הביקורים.",
+ "notes": "שלושה מדריכים כתובים מתארים את אותו מהלך (GTA Culture, GTA 6 Bunker ו-GTA6Smash, ובנוסף EZG). המחלוקות: GTA Culture כותב ארבעה ימי משחק ו-GTA 6 Bunker עם GameSpot ארבעה עד חמישה; GTA Culture ממקם את הבית ממערב למכרה MacAlister, EZG צפון-מזרחית לגרייסון בכיוון מוראו, ובמאגר המפה הבית רשום במוראו — שלושתם אותו אזור. ה-$10,000 מופיע במקור אחד בלבד. הקוד 7522 שעל הארון ליד הגופה לא נפתח לשום דבר נכון ל-22.12.2026.",
+ "src": [
+  "gcnancy",
+  "bunkernancy",
+  "smashnancy"
+ ]
+},
+{
+ "id": "immortal",
+ "name": "The Immortal Man (Terminator NPC)",
+ "he": "האיש האלמותי במגדל של Key Lento",
+ "region": "Badger R&D Tower, Key Lento (ליד Key Lento Candy)",
+ "cats": [
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  429.153125,
+  700.721875
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "מפגש אופציונלי ולא משימה: הוא הולך אחריכם ולא נפגע מכלום עד שהזמן שלו נגמר",
+  "$2,000 על הגופה אחרי שהוא נהיה בן תמותה (לפי GTA Playbook)",
+  "בדרך: רובה צלפים Shrewsbury SM-69 ו-Zombix על המדף, מצנח בראש המגדל, וקלף Thelma בחדר הבקרה"
+ ],
+ "steps": [
+  "נוסעים למגדל Badger R&D באמצע Key Lento, ממערב לכביש המהיר וליד Key Lento Candy. מטפסים על שער הרשת, נכנסים בדלת האפורה עם שלטי האזהרה ועולים בסולם לחדר הבקרה.",
+  "על המדף שבחוץ מחכים רובה צלפים Shrewsbury SM-69 ו-Zombix, ובראש המגדל מצנח. לוקחים את שניהם.",
+  "מסתכלים דרך הכוונת על אדם בודד למטה ומחזיקים אותו במרכז. לא צריך לירות: הוא עוצר, מסתכל למעלה ומעביר אצבע על הגרון.",
+  "מאותו רגע שום דבר לא פוגע בו והוא עולה למגדל. לא נשארים על הרצפה העליונה, הוא מפיל אתכם בבת אחת.",
+  "הדרך הבטוחה: יורדים לחצי הסולם ונתלים שם כתשעים שניות, עד שהפרומפטים משתנים מ-Defuse ו-Provoke ל-Greet ו-Taunt.",
+  "ואז מטפסים לרצפה, נלחמים בו וזורקים אותו מעל המעקה. או קופצים עם המצנח ובורחים."
+ ],
+ "needs": "free roam, בלי דרישת פרק. ג'ייסון או לוסיה, ולפי Game8 רק כשהדמות לבד.",
+ "notes": "שני מדריכים כתובים מתארים את המפגש (GTA BOOM ו-GTA Playbook), ועוד שניים מאמתים אותו (Game8 ו-GFinity). GTA BOOM מתאר אותו כבלתי ניתן להריגה ובורחים במצנח; GTA Playbook מוסיף את השיטה — תשעים שניות ואז הוא אדם רגיל — ואת ה-$2,000, וזה מופיע רק אצלו. GTA Playbook גם מדווח שהמפגש עובד ממקומות גבוהים אחרים (שלט פרסום בפורט גלהורן, גשר הרכבת), כך שהמגדל הוא נקודת ההתחלה המקובלת ולא היחידה. שווה שמירה ידנית לפני: שחקן אחד דיווח שהוא לא פגש אותו שוב באותה שמירה אחרי שהרג אותו.",
+ "src": [
+  "boomimmortal",
+  "pbimmortal"
  ]
 }
 ]
