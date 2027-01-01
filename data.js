@@ -372,6 +372,22 @@ window.SRC = {
  "GTA Culture (Evergreen Cabin)",
  "https://gtaculture.com/wiki/evergreen-cabin"
 ],
+  "grmermaid": [
+ "Game Rant (Mermaid & Humanatee)",
+ "https://gamerant.com/gta-6-mermaid-location-humanatee-tattoo/"
+],
+  "ggsmermaid": [
+ "games.gg (Secret Mermaid)",
+ "https://games.gg/grand-theft-auto-vi/guides/where-to-find-the-secret-mermaid-in-gta-6/"
+],
+  "gtscarface": [
+ "GTA Scoop (Scarface easter egg)",
+ "https://gtascoop.com/guides/gta-6-scarface-easter-egg/"
+],
+  "kgscarface": [
+ "KeenGamer (Scarface easter egg)",
+ "https://www.keengamer.com/articles/guides/gta-6-scarface-easter-egg-little-friend-smg/"
+],
   "ldsos": [
  "Leonida Decoded (SOS island)",
  "https://leonidadecoded.org/secrets/sos-island-sendbeer-phone"
@@ -2862,6 +2878,80 @@ window.PLACES = [
  "src": [
   "boomimmortal",
   "pbimmortal"
+ ]
+},
+{
+ "id": "mermaid",
+ "name": "Mermaid Display (Oceanarium curiosity)",
+ "he": "תצוגת ה-Mermaid וה-Humanatee מאחורי האוקיאנריום",
+ "region": "Vice City Oceanarium, Catalan Key (דרומית-מזרחית לוייס סיטי)",
+ "cats": [
+  "secret"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  518.0,
+  563.3
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "סריקת WAiNK של Mermaid Display, אחת מ-35 הקוריוזיטיז שדרושים ל-100% ולטרופי You WAiNKer!",
+  "מגזין Mermaid Tattoo Book באותו בניין פותח שני קעקועים סודיים לרגליים"
+ ],
+ "steps": [
+  "מגיעים לאוקיאנריום של וייס סיטי בקטלן קי. נכנסים בשער הרגיל אבל לא נכנסים לבניין עם האקווריומים.",
+  "ממשיכים לאחור לאזור הטעינה והמחסנים שליד המים, בפינה הצפון-מזרחית. סל הבאסקט ליד מבני התחזוקה הוא נקודת הציון.",
+  "חומקים ליד השומרים ונכנסים בדלת הכחולה שהחזיק פתוחה דלי. בפנים מכולות ומיכלים.",
+  "מחפשים דלת עם שלט של בת ים. על הרצפה לידה מונח המגזין — מרימים אותו, והוא פותח שני קעקועים.",
+  "עוברים בדלת וממשיכים באזור עם תאורה שחורה עד למיכל הזכוכית עם התאורה הירוקה. השלט עליו: The Mermaid and the Humanatee.",
+  "נעמדים קרוב לזכוכית וסורקים עם WAiNK. הסריקה נרשמת כ-Mermaid Display. את הזכוכית אי אפשר לשבור, גם לא עם רקטה."
+ ],
+ "needs": "free roam, ג'ייסון או לוסיה. אין דרישת פרק. יש שומרים בסביבה — מתגנבים או מנטרלים בלי להרוג.",
+ "notes": "שני מדריכים כתובים מתארים את אותו מקום ואותם שני פרסים (Game Rant ו-games.gg). במאגר המפה התצוגה רשומה כ'garage with the reptile terrariums, behind dirty plastic curtains, past the Style magazine' — אותו מבנה מאחורי האוקיאנריום — והמגזין שם נקרא Mermaid Tattoo Book. Game Rant מדגיש שהסריקה נספרת לאחת מ-35 קוריוזיטיז ולטרופי You WAiNKer!, ו-games.gg מפרט שהמגזין פותח שני קעקועים סודיים.",
+ "src": [
+  "grmermaid",
+  "ggsmermaid"
+ ]
+},
+{
+ "id": "scarface",
+ "name": "Scarface motel room (Little Friend W-10)",
+ "he": "החדר של סקרפייס במוטל Sunlite",
+ "region": "Sunlite Motel, Shore Dr, Ocean Beach, Vice Beach",
+ "cats": [
+  "weapon",
+  "money"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  572.34375,
+  499.5625
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "Little Friend W-10, גרסה ייחודית של Wortham W-10 מיקרו-SMG עם משתיק",
+  "כמה גלילי מזומן וקוקאין ליד הגופה",
+  "בהמשך: Albany Cereza Manana אדומה וחולצת Hawaii של טוני מונטנה, ברציפים בווקסמן איילנד"
+ ],
+ "steps": [
+  "מגיעים למוטל Sunlite בשדרת Shore בדרום Ocean Beach, ליד מלון Atlantis ובניין הבר-דיינר Bobby Hurricane's, מול מכון Muscle Sands.",
+  "עולים במדרגות החיצוניות לקומה השנייה ופונים לדלת הראשונה מימין — דירה 3C — ודוחפים אותה. היא עוד לא נפתחת.",
+  "ממשיכים לאורך השביל סביב כל הבניין עד לחזית. שם נשמעות יריות ורואים את סצנת הבריחה במכונית האדומה. אין צורך לרדוף אחריה.",
+  "חוזרים ל-3C. הדלת פתוחה: אמבטיה מלאה דם, מסור שרשרת באמבטיה וגופה על הרצפה.",
+  "מרימים את ה-Little Friend W-10 שליד הגופה, ואת המזומן והקוקאין. יוצאים מהר: המשטרה מגיעה תוך רגעים.",
+  "בהמשך הדרך: המכונית האדומה, Albany Cereza Manana, חונה ברציפים בווקסמן איילנד, דרומית למסעדת The Savannah. בתא המטען חולצת Hawaii אדומה. רישום ב-Pay 'n' Spray עולה $4,900 ומכירה מחזירה כ-$1,550."
+ ],
+ "needs": "free roam, בלי דרישת פרק. לפי מדריך אחד הסצנה מתנגנת בין 12:00 ל-13:00 בשעון המשחק. לבוא לבד ועם מדרכה פנויה מול הדיינר, אחרת הרכב הבורח לא ייכנס.",
+ "notes": "שני מדריכים כתובים מתארים את אותו חדר (GTA Scoop ו-KeenGamer), ו-Dexerto ממקם אותו באותו מוטל. המחלוקות: GTA Scoop כותב שאין דרישת פרק או שעה ומזכיר את חלון 12:00–13:00 כדיווח של מדריך אחד, בעוד KeenGamer ממליץ להגיע בשעה הזאת, לבד, ועם מקום פנוי לרכב הבורח. KeenGamer הוא גם היחיד שמפרט את המכונית והחולצה בווקסמן איילנד ואת מחירי הרישום והמכירה. המזומן והקוקאין מופיעים בשניהם, וכך גם שהמסור עצמו הוא תפאורה ואי אפשר לקחת אותו.",
+ "src": [
+  "gtscarface",
+  "kgscarface"
  ]
 }
 ]
