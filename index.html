@@ -126,7 +126,7 @@ try{done=new Set(JSON.parse(localStorage.getItem(DONE_KEY)||"[]"));}catch(e){don
 function saveDone(){try{localStorage.setItem(DONE_KEY,JSON.stringify([...done]));}catch(e){}}
 function toggleDone(id){if(done.has(id))done.delete(id);else done.add(id);saveDone();applyFilter();if(st.sel===id)select(id,false);}
 /* places the player has already done, carried in data.js as "done": true. Seeded once, so un-marking sticks. */
-const SEED_KEY="gta6done-seed1";
+const SEED_KEY="gta6done-seed2";
 try{if(!localStorage.getItem(SEED_KEY)){PLACES.filter(p=>p.done).forEach(p=>done.add(p.id));saveDone();localStorage.setItem(SEED_KEY,"1");}}catch(e){}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));

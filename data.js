@@ -431,7 +431,27 @@ window.SRC = {
   "gta6smashbttf": [
  "GTA6Smash (FLX PWRD Blista)",
  "https://gta6smash.com/news/gta-6-back-to-the-future-delorean-flx-pwrd-blista-location/"
-]
+],
+  "dodocult": [
+   "GTA Culture (Dodos Rising)",
+   "https://gtaculture.com/guides/gta-6-dodos-rising-questline"
+  ],
+  "dodohub": [
+   "GTA 6 Hub (Dodo, Rise!)",
+   "https://gtasixhub.com/wiki/gameplay/dodo-rise"
+  ],
+  "dodolex": [
+   "LeonidaPedia (Dodo, Rise! script)",
+   "https://leonidapedia.wiki/missions/dodo-rise"
+  ],
+  "dodogitm": [
+   "GITM.GG (Dodo, Rise!)",
+   "https://gitm.gg/guides/gta-6-dodo-rise/"
+  ],
+  "dodopower": [
+   "PowerPyx (Dodo, Rise!)",
+   "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/"
+  ]
 };
 
 window.AREAS = [{"n":"Vice City","x":483.5,"y":507.5,"c":1124},{"n":"Vice Beach","x":565.8,"y":476.2,"c":409},{"n":"Port Gellhorn","x":312.2,"y":393.9,"c":314},{"n":"Key Lento","x":435.1,"y":693.2,"c":235},{"n":"Hamlet","x":430.4,"y":613.8,"c":166},{"n":"Ambrosia","x":425.6,"y":384.9,"c":132},{"n":"Capri","x":303.9,"y":506.5,"c":100},{"n":"Watson Bay","x":361.2,"y":605.8,"c":87},{"n":"Waning Sands","x":506.6,"y":387.1,"c":77},{"n":"Ocean Beach, Vice Beach","x":567.8,"y":484.5,"c":61},{"n":"Gellhorn International Raceway","x":310.8,"y":449.1,"c":61},{"n":"Mariana County","x":383.7,"y":652.5,"c":43},{"n":"Lummox County","x":419.5,"y":294.4,"c":42},{"n":"Kelly County","x":354,"y":401,"c":41},{"n":"Downtown, Vice City","x":492.5,"y":514.6,"c":38},{"n":"Crosstown, Vice City","x":492.4,"y":472.5,"c":31},{"n":"Rockridge, Vice City","x":470.6,"y":487.3,"c":26},{"n":"Gloriana Key","x":530.4,"y":569.7,"c":25},{"n":"Vice-Dale County","x":517.6,"y":465.6,"c":25},{"n":"Leonida","x":418,"y":403,"c":22},{"n":"Southside, Vice City","x":452.7,"y":583.3,"c":19},{"n":"Stockyard, Vice City","x":500,"y":456.5,"c":18},{"n":"Salton, Vice City","x":463.3,"y":516.8,"c":17},{"n":"Allied Crystal, Ambrosia","x":424.5,"y":395.5,"c":17},{"n":"Leonard County","x":489.1,"y":389,"c":16},{"n":"Catalan Key","x":512.3,"y":567.4,"c":15},{"n":"Vice City International Airport","x":436.2,"y":528.8,"c":15},{"n":"Shore Dr, Ocean Beach, Vice Beach","x":572.5,"y":495.3,"c":14},{"n":"Tequesta, Vice City","x":484.9,"y":549.5,"c":14},{"n":"Vice Decor District, Vice City","x":505.5,"y":443.1,"c":12},{"n":"Port Vice City","x":547.7,"y":530.8,"c":11},{"n":"Little Cuba, Vice City","x":474.5,"y":511.9,"c":10},{"n":"SW 4th St, Vice Beach","x":557.9,"y":456.8,"c":10},{"n":"Peregrine Bay","x":463,"y":627.5,"c":9},{"n":"La Perle, Vice City","x":481.9,"y":465.2,"c":9},{"n":"Washington Beach, Vice Beach","x":567.1,"y":442.5,"c":8},{"n":"Belville","x":480,"y":423.4,"c":8},{"n":"Bayside, Vice City","x":499.2,"y":479.7,"c":8},{"n":"Prison, Hamlet","x":427.1,"y":600.5,"c":8},{"n":"Rialto Islands","x":516.1,"y":474.2,"c":7},{"n":"Catalan Blvd, Downtown, Vice City","x":497.2,"y":517,"c":7},{"n":"Calderone Ave, Southside, Vice City","x":454.7,"y":570.1,"c":7},{"n":"El Joven Blvd, Southside, Vice City","x":460,"y":577.4,"c":7},{"n":"Tequesta Retreat, Vice City","x":504.1,"y":546,"c":6},{"n":"Route 1, Key Lento","x":416.4,"y":716.8,"c":6},{"n":"Millport","x":479.2,"y":309.2,"c":6},{"n":"Shoreline, Vice City","x":508.4,"y":510,"c":4},{"n":"Balsero, Vice City","x":447.5,"y":489.6,"c":4},{"n":"Decor District, Vice City","x":502.8,"y":442.1,"c":4}];
@@ -3006,6 +3026,49 @@ window.PLACES = [
   "pbeggtower",
   "gceggtower",
   "twseggtower"
+ ]
+},
+{
+ "id": "dodorising",
+ "done": true,
+ "name": "Dodos Rising (animal rights questline)",
+ "he": "דודוס רייזינג - קו המשימות של פעילי זכויות בעלי החיים",
+ "region": "המפגינים מול האוקיאנריום, Vice City Oceanarium, Catalan Key (או מדרום לשדה התעופה VCIA)",
+ "cats": [
+  "secret",
+  "money"
+ ],
+ "ch": 2,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  514.53,
+  566.69
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "5,000 דולר בסוף הקו - לא בסיום המשימה אלא בהודעה נפרדת של איבון שמגיעה בזמן שמסתובבים בליאונידה",
+  "הקריסטל של רוזבוד ב-Sisters of the Sea, אופציונלי, נמצא על הדרך",
+  "הקו לא נספר בכל רשימות trophy של Strangers & Freaks; רשימה אחת מוסיפה אותו כגדיל תשיעי - דיווח, לא מאומת"
+ ],
+ "steps": [
+  "מתחילים אצל המפגינים: מדרום לשדה התעופה של וייס סיטי (מוביל בשם Noah) או מול האוקיאנריום בקאטלן קיי (Rosebud). נותנים להם את הפרטים ומחכים להודעה עם המשימה הראשונה - לפי מקור אחד זה בערך יום במשחק.",
+  "Bring Out the Chimp - דרום וייס סיטי, יוצאת מההודעה של Noah.",
+  "Sisters of the Sea - האוקיאנריום: עוקבים אחרי רוזבוד, מגנים עליה, עונים לה, לוקחים את הקריסטל, גונבים את המשאית ומובילים את האורקה לנקודת המסירה בקורסייר קיי.",
+  "Twin Flames - תחנת הדלק בווטסון ביי: פוגשים את טיילר, מתנגשים עם המשאית לתוך אתר הפרקינג, מפעילים את האזעקה, פותחים את השסתומים הנכונים ומטפסים לכבות את המקדחה.",
+  "Dodo, Rise! - אמראלד ספרינגס: גונבים ביצה בפארק, מאכילים את הדודו בספרונק, עוברים בשוק הפירות ובווטרינר בקאפרי, הודפים את סוכני מוטנדיס ומטפסים למגדל התצפית של מרכז המבקרים Pelican Valley בווטסון ביי.",
+  "בפסגת המגדל מוסרים את הדודו לאיבון, והיא זורקת אותו מהמגדל כדי שיעוף. הדודו לא עף, נופל ומת, ואיבון מאשימה את העוזרים שלה ומבקשת ציפור שיודעת לעוף.",
+  "מחכים להודעת ההמשך של איבון בשביל ה-5,000. אם הכסף לא הגיע בסוף הקו, בודקים הודעות לפני שמניחים שמשהו נשבר."
+ ],
+ "needs": "שתי המשימות הראשונות בכל סדר, ואז Twin Flames, ואז Dodo, Rise!. אפשר להתחיל עם ג'ייסון או לוסיה. הפרק שנוי במחלוקת: מקור אחד כותב 'כל פרק', מקור אחר ממקם את Twin Flames במחצית השנייה של פרק 2.",
+ "notes": "הסמן הוא נקודת הפתיחה של המפגינים מול האוקיאנריום (strangers-011 במאגר, מדויק). מגדל הסיום הוא מגדל התצפית של מרכז המבקרים Pelican Valley בווטסון ביי, בערך 395,597 במפה. המקורות חלוקים על מי משחק את Dodo, Rise! (ג'ייסון או לוסיה), על מספר המשימות (ארבע מול שש ברשימה אחת) ועל הפרק. תסריט הסצינה ב-LeonidaPedia מאשר שאיבון זורקת את הדודו מהמגדל והוא נופל.",
+ "src": [
+  "dodocult",
+  "dodohub",
+  "dodolex",
+  "dodogitm",
+  "dodopower"
  ]
 }
 ]
