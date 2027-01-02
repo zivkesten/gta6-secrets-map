@@ -372,6 +372,18 @@ window.SRC = {
  "GTA Culture (Evergreen Cabin)",
  "https://gtaculture.com/wiki/evergreen-cabin"
 ],
+  "pbeggtower": [
+ "GTA Playbook (Easter egg tower)",
+ "https://gtaplaybook.com/gta6/answers/easter-egg-tower/"
+],
+  "gceggtower": [
+ "GTA Culture (Bluegrass Antenna Mast)",
+ "https://gtaculture.com/wiki/bluegrass-antenna-mast"
+],
+  "twseggtower": [
+ "The Games Wiki (Bluegrass Radio Mast)",
+ "https://thegameswiki.com/gta6/wiki/bluegrass-radio-mast"
+],
   "grmermaid": [
  "Game Rant (Mermaid & Humanatee)",
  "https://gamerant.com/gta-6-mermaid-location-humanatee-tattoo/"
@@ -2952,6 +2964,45 @@ window.PLACES = [
  "src": [
   "gtscarface",
   "kgscarface"
+ ]
+},
+{
+ "id": "eggtower",
+ "name": "Easter egg tower (Bluegrass Antenna Mast)",
+ "he": "מגדל ביצי הפסחא בבלאגראס",
+ "region": "Bluegrass Antenna Mast, north of Hamlet, South Vice-Dale County",
+ "cats": [
+  "secret",
+  "vehicle"
+ ],
+ "ch": null,
+ "conf": "multi",
+ "prec": "exact",
+ "pos": [
+  432.3125,
+  585.0
+ ],
+ "star": true,
+ "isNew": true,
+ "reward": [
+  "קטע סינמטי: הביצה נופלת על השמשה של סוכן נדל\"ן בקומט צהובה פתוחה, שצועק \"I don't have to disclose a history of flooding! It's Leonida, a history of flooding is assumed!\"",
+  "הביצה היא חצי מהדרך ל-Pfister Gentrifier Comet, הרכב של אותו סוכן, שמחכה מחוץ למוטל בסלטון"
+ ],
+ "steps": [
+  "מטפסים על תורן Bluegrass, התורן האדום-לבן שמצפון לחמלט, ליד בית הקברות. הדרך למעלה היא סולם ארוך בתוך התורן, ארבע עד שבע דקות טיפוס, עם פלטפורמות בדרך.",
+  "לפני העלייה מצטיידים במצנח, כי הדרך למטה היא קפיצה.",
+  "מטפסים עד הפלטפורמה שמתחת לרמפה של קפיצת ה-BASE. שם תלוי קן גדול עם ביצים צבעוניות.",
+  "עומדים צמוד לקן ולוחצים משולש (Y באקסבוקס) על Easter Egg. בלילה אין פרומפט, אז עולים בשעות היום.",
+  "זורקים את הביצה החוצה מעל המעקה ולא על הפלטפורמה: מכוונים עם L2, טוענים כוח עם R2 ומשחררים.",
+  "המצלמה יורדת עם הביצה אל הכביש. סוכן נדל\"ן בקומט צהובה פתוחה מדבר בטלפון, הביצה מתנפצת לו על השמשה, והוא צועק.",
+  "בהמשך: כדי לקחת את הרכב עצמו מנקים את מעבדת Kitty Litter במוטל בסלטון (נפתחת בפרק 3), ישנים לילה וחוזרים בבוקר. הסוכן מסתובב בחניון ליד Slator Towing, והרכב פתוח בלי אזעקה ובלי גשש. רישום ב-Pay 'n' Spray עולה $9,350."
+ ],
+ "needs": "free roam, בלי דרישת פרק לזריקת הביצה. מצנח לירידה, ועולים בשעות היום. הרכב עצמו דורש את מעבדת Kitty Litter, שנפתחת בפרק 3.",
+ "notes": "ארבעה מקורות כתובים מתארים את אותו תורן ואת אותה ביצה (GTA Playbook, GTA Culture, The Games Wiki ו-Polygon), ובנוסף Leonidapedia מתעד את הציטוט של הסוכן. המחלוקות: זמן הטיפוס — GTA Playbook כותב כארבע דקות ו-GTA Culture חמש עד שבע; GTA Playbook מוסיף שבלילה אין פרומפט לביצה; GTA Culture ממליצה להצטייד במצנח מראש. את שרשרת הרכב המלאה (מעבדת Kitty Litter, הלינה, המחירים) מפרט רק GTA Playbook, בעוד The Games Wiki רק מפנה למוטל בסלטון — ובמאגר המפה הרכב אכן רשום מחוץ למוטל בסלטון. במאגר גם רשום שהביצה עצמה לא נשמרת באינוונטר: זורקים אותה וזהו.",
+ "src": [
+  "pbeggtower",
+  "gceggtower",
+  "twseggtower"
  ]
 }
 ]
