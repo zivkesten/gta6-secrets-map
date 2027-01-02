@@ -1223,6 +1223,7 @@ window.PLACES = [
  },
  {
  "id": "alien",
+ "done": true,
  "name": "Alien lab, South Point Airfield",
  "he": "מעבדת החייזרים (החלום והבונקר)",
  "region": "South Point Airfield, Hamlet",
@@ -1746,6 +1747,7 @@ window.PLACES = [
 },
 {
  "id": "sharktooth",
+ "done": true,
  "name": "Presidential bunker, Sharktooth Island",
  "he": "הבונקר הנשיאותי באי Sharktooth",
  "region": "Sharktooth Island, Leonard County (צפונית ל-Waning Sands)",
@@ -2064,6 +2066,7 @@ window.PLACES = [
 },
 {
  "id": "hell",
+ "done": true,
  "name": "Circles of Hell (Defeat Satan)",
  "he": "מסיבת הגיהינום (קרב נגד השטן)",
  "region": "North Port Gellhorn, בית Hellhole (Kelly County)",
