@@ -2401,6 +2401,7 @@ window.PLACES = [
 },
 {
  "id": "mushroom",
+  "done": true,
  "name": "Mushroom Trip (stamina course)",
  "he": "טריפ הפטריות (קורס מכשולים לסטמינה)",
  "region": "Camp on the south-east shore of Lake Tallaloko, north of Millport",
