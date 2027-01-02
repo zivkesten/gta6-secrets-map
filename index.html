@@ -77,6 +77,9 @@ ul{padding:0 18px 0 0;margin:0}ul li{margin:0 0 5px}
 .item{display:block;width:100%;text-align:right;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 11px;margin-bottom:8px;color:inherit}
 .item b{font-size:14px}.item span{font-size:12px;color:var(--mut)}
 .empty{padding:30px;text-align:center;color:var(--mut)}
+.donebtn{display:inline-flex;gap:6px;align-items:center;margin:0 0 8px;font-size:13px}
+.donebtn.on{background:var(--money);border-color:var(--money);color:#06210f;font-weight:700}
+.item .ok{color:var(--money);font-weight:700}
 </style>
 </head>
 <body>
@@ -116,7 +119,12 @@ const TILES={minX:160,minY:160,maxX:832,maxY:800};
 const BOUNDS=L.latLngBounds([-TILES.maxY,TILES.minX],[-TILES.minY,TILES.maxX]);
 const BASE="https://gta6.fbritoferreira.com";
 const M_PER_UNIT=32; // estimate only: 1 map unit ~ 32 m (whole map ~33 km across)
-const st={ch:0,cats:new Set(),q:"",newOnly:false,sel:null,night:false};
+const st={ch:0,cats:new Set(),q:"",newOnly:false,sel:null,night:false,hideDone:false};
+const DONE_KEY="gta6done";
+let done=new Set();
+try{done=new Set(JSON.parse(localStorage.getItem(DONE_KEY)||"[]"));}catch(e){done=new Set();}
+function saveDone(){try{localStorage.setItem(DONE_KEY,JSON.stringify([...done]));}catch(e){}}
+function toggleDone(id){if(done.has(id))done.delete(id);else done.add(id);saveDone();applyFilter();if(st.sel===id)select(id,false);}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
@@ -158,8 +166,9 @@ function syncMarkers(){
     if(v&&!map.hasLayer(m))m.addTo(map);
     if(!v&&map.hasLayer(m))map.removeLayer(m);
     if(!v)return;
-    const sel=st.sel===p.id;
-    m.setStyle({radius:(p.star?9:7)+(sel?4:0),weight:sel?3:(p.star?2:1.6),color:sel?"#ffd23f":"#fff"});
+    const sel=st.sel===p.id,dn=done.has(p.id);
+    m.setStyle({radius:(p.star?9:7)+(sel?4:0),weight:sel?3:(p.star?2:1.6),color:sel?"#ffd23f":"#fff",fillOpacity:dn?0.32:1,dashArray:dn?"3 2":null});
+    m.setTooltipContent((dn?"✓ ":"")+p.he);
     if(sel)m.bringToFront();
     if(labelOn()||sel){if(!m.isTooltipOpen())m.openTooltip();}else if(m.isTooltipOpen())m.closeTooltip();
   });
@@ -171,6 +180,7 @@ map.on("zoomend",syncMarkers);
 
 /* ---------------- filters ---------------- */
 function visible(p){
+  if(st.hideDone&&done.has(p.id))return false;
   if(st.newOnly&&!p.star)return false;
   if(st.cats.size&&!p.cats.some(c=>st.cats.has(c)))return false;
   if(st.ch&&p.ch&&p.ch>st.ch)return false;
@@ -179,7 +189,7 @@ function visible(p){
 }
 function applyFilter(){
   const n=PLACES.filter(visible).length;
-  $("count").textContent=n+" מתוך "+PLACES.length+" מקומות";
+  $("count").textContent=n+" מתוך "+PLACES.length+" מקומות"+(done.size?" · ✓ "+done.size:"");
   if(st.sel){const p=PLACES.find(x=>x.id===st.sel);if(p&&!visible(p))closePanel();}
   syncMarkers();
   if($("list").classList.contains("open"))buildList();
@@ -196,12 +206,15 @@ function select(id,fly){
     p.cats.map(c=>`<span class="tag" style="border-color:${CAT[c][1]}">${CAT[c][0]}</span>`).join("")+
     `<span class="tag ${p.conf}">${CONF[p.conf]}</span>`+prec+
     `<span class="tag">${p.ch?"מפרק "+p.ch+" · "+CHAPTERS[p.ch]:"פרק לא ידוע"}</span>`;
-  let h="<h3>מה מקבלים</h3><ul>"+p.reward.map(r=>"<li>"+esc(r)+"</li>").join("")+"</ul>";
+  const isDone=done.has(p.id);
+  let h='<button class="chip donebtn'+(isDone?" on":"")+'" id="donebtn">'+(isDone?"✓ עשיתי":"סמן שעשיתי")+'</button>';
+  h+="<h3>מה מקבלים</h3><ul>"+p.reward.map(r=>"<li>"+esc(r)+"</li>").join("")+"</ul>";
   h+="<h3>איך משיגים, צעד אחר צעד</h3><ol>"+p.steps.map(s=>"<li>"+esc(s)+"</li>").join("")+"</ol>";
   h+="<h3>דרישות</h3><div>"+esc(p.needs)+"</div>";
   if(p.notes)h+=`<div class="warn">${esc(p.notes)}</div>`;
   h+=`<h3>מקורות</h3><div class="src">`+p.src.map(k=>SRC[k]?`<div><a href="${SRC[k][1]}" target="_blank" rel="noopener">${esc(SRC[k][0])}</a></div>`:"").join("")+"</div>";
   $("pb").innerHTML=h;$("panel").scrollTop=0;$("panel").classList.add("open");
+  const db=$("donebtn");if(db)db.onclick=()=>toggleDone(p.id);
   $("list").classList.remove("open");$("near").classList.remove("open");
   try{if(history.replaceState)history.replaceState(null,"","#"+id);}catch(e){}
   if(fly)focusPlace(p);
@@ -221,7 +234,7 @@ $("close").onclick=closePanel;
 /* ---------------- list ---------------- */
 function buildList(){
   const v=PLACES.filter(visible);
-  $("items").innerHTML=v.length?v.map(p=>`<button class="item" data-id="${p.id}"><b>${esc(p.he)}</b>${p.isNew?' <span style="color:#ffd23f">★ חדש</span>':""} <span>· ${esc(p.region)}</span><br>${p.cats.map(c=>`<span class="dot" style="background:${CAT[c][1]}"></span> <span>${CAT[c][0]}</span>`).join(" &nbsp; ")} <span>· ${p.ch?"פרק "+p.ch:"פרק לא ידוע"} · ${CONF[p.conf]}</span></button>`).join(""):'<div class="empty">אין מקומות בסינון הזה</div>';
+  $("items").innerHTML=v.length?v.map(p=>`<button class="item" data-id="${p.id}"><b>${done.has(p.id)?'<span class="ok">✓ </span>':""}${esc(p.he)}</b>${p.isNew?' <span style="color:#ffd23f">★ חדש</span>':""} <span>· ${esc(p.region)}</span><br>${p.cats.map(c=>`<span class="dot" style="background:${CAT[c][1]}"></span> <span>${CAT[c][0]}</span>`).join(" &nbsp; ")} <span>· ${p.ch?"פרק "+p.ch:"פרק לא ידוע"} · ${CONF[p.conf]}</span></button>`).join(""):'<div class="empty">אין מקומות בסינון הזה</div>';
   $("items").querySelectorAll(".item").forEach(b=>b.onclick=()=>select(b.dataset.id,true));
 }
 $("listbtn").onclick=()=>{buildList();$("list").classList.add("open");};
@@ -235,6 +248,7 @@ function buildFilters(){
   const kr=$("catRow");kr.innerHTML='<span class="lbl">סוג:</span>';
   Object.keys(CAT).forEach(c=>{const b=document.createElement("button");const on=st.cats.has(c);b.className="chip cat"+(on?" on":"");if(on){b.style.background=CAT[c][1];b.style.borderColor=CAT[c][1];}b.innerHTML=`<span class="dot" style="background:${CAT[c][1]}"></span>${CAT[c][0]}`;b.onclick=()=>{on?st.cats.delete(c):st.cats.add(c);buildFilters();applyFilter();};kr.appendChild(b);});
   const sb=document.createElement("button");sb.className="chip star"+(st.newOnly?" on":"");sb.innerHTML="★ החדשים ("+PLACES.filter(p=>p.star).length+")";sb.onclick=()=>{st.newOnly=!st.newOnly;buildFilters();applyFilter();};kr.appendChild(sb);
+  const db=document.createElement("button");db.className="chip"+(st.hideDone?" on":"");db.innerHTML="✓ הסתר מה שעשיתי";db.onclick=()=>{st.hideDone=!st.hideDone;buildFilters();applyFilter();};kr.appendChild(db);
   const nb=document.createElement("button");nb.className="chip"+(st.night?" on":"");nb.innerHTML=st.night?"🌙 מפת לילה":"☀️ מפת יום";nb.onclick=()=>{st.night=!st.night;map.removeLayer(tiles);tiles=makeTiles(st.night?"night":"day").addTo(map);buildFilters();};kr.appendChild(nb);
   const s=document.createElement("input");s.id="search";s.placeholder="חיפוש…";s.value=st.q;s.oninput=()=>{st.q=s.value.trim();applyFilter();};$("qRow").innerHTML="";$("qRow").appendChild(s);
   $("sub").textContent=(st.ch?("עד פרק "+st.ch):"כל הפרקים")+(st.newOnly?" · רק החדשים":"");
@@ -284,7 +298,7 @@ function buildNear(){
   const v=PLACES.filter(visible).map(p=>({p:p,d:dist(p.pos,anchor.pos)})).sort((a,b)=>a.d-b.d);
   $("neartitle").textContent="שווה ליד "+anchor.name+" ("+v.length+")";
   $("nearitems").innerHTML=(v.length?v.map(x=>{const p=x.p;
-    return `<button class="item" data-id="${p.id}"><b>${esc(p.he)}</b> <span class="dist">${fmtD(x.d)}</span>${p.isNew?' <span style="color:#ffd23f">★</span>':""}<br><span>${esc(p.region)}</span><br>${p.cats.map(c=>`<span class="dot" style="background:${CAT[c][1]}"></span> <span>${CAT[c][0]}</span>`).join(" &nbsp; ")} <span>· ${p.ch?"פרק "+p.ch:"פרק לא ידוע"}</span></button>`;
+    return `<button class="item" data-id="${p.id}"><b>${done.has(p.id)?'<span class="ok">✓ </span>':""}${esc(p.he)}</b> <span class="dist">${fmtD(x.d)}</span>${p.isNew?' <span style="color:#ffd23f">★</span>':""}<br><span>${esc(p.region)}</span><br>${p.cats.map(c=>`<span class="dot" style="background:${CAT[c][1]}"></span> <span>${CAT[c][0]}</span>`).join(" &nbsp; ")} <span>· ${p.ch?"פרק "+p.ch:"פרק לא ידוע"}</span></button>`;
   }).join(""):'<div class="empty">אין מקומות בסינון הנוכחי</div>')+'<div class="scale-note">המרחקים הערכה: יחידת מפה אחת ≈ 32 מטר, כלומר כל המפה כ-33 ק"מ. לא נתון רשמי מהמשחק.</div>';
   $("nearitems").querySelectorAll(".item").forEach(b=>b.onclick=()=>select(b.dataset.id,true));
 }
